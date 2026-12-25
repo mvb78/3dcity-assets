@@ -3,6 +3,8 @@
 > ### 🏙️ Diese Modelle fahren und stehen in den 3D-Stadtwelten von **[3dcity.live](https://3dcity.live)**
 > Schau sie dir dort in Bewegung an: **https://3dcity.live**
 
+**[Galerie mit 3D-Ansicht und Download](https://mvb78.github.io/3dcity-assets/)**
+
 Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
 Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
@@ -268,9 +270,11 @@ blender -b --factory-startup -P scripts/build_cars.py
 blender -b --factory-startup -P scripts/build_trains.py
 blender -b --factory-startup -P scripts/build_fountains.py
 blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu
+python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README
 ```
 
 ## Lizenz
 
 - **Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von [3dcity.live](https://3dcity.live), CC BY 4.0“*.
 - **Skripte** (`scripts/`): [MIT](scripts/LICENSE).
+- **3D-Anzeige der Galerie** (`vendor/`): three.js, [MIT](vendor/LICENSE).

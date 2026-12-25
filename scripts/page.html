@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Freie 3D-Modelle · 3dcity.live</title>
+<meta name="description" content="Freie 3D-Modelle (glTF) von Bussen, Autos, Zügen, Trams und Brunnen. CC BY 4.0.">
+<style>
+:root{--bg:#eef0f2;--card:#fff;--ink:#14181d;--soft:#56616d;--line:#d9dee3;--accent:#c8102e;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1f25;--ink:#eef1f4;--soft:#a0abb7;--line:#2b333c;--accent:#ff5a6e}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 24px}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+header p{max-width:62ch;color:var(--soft);margin:0 0 24px}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem;padding:14px 22px;border-radius:10px}
+.cta-note{display:block;margin-top:8px;color:var(--soft);font-size:.9rem}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none}
+section{scroll-margin-top:56px;padding-top:36px}
+h2{margin:0 0 16px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shot{position:relative;border:0;padding:0;background:none;cursor:pointer;display:block}
+.shot img{display:block;width:100%;height:auto}
+.tag{position:absolute;right:10px;bottom:10px;background:#000b;color:#fff;font-size:.8rem;padding:4px 10px;border-radius:99px}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+h3{margin:0 0 6px;font-size:1.05rem}
+.info p{margin:0 0 12px;color:var(--soft);font-size:.93rem}
+.links{margin-top:auto;display:flex;gap:16px;font-size:.93rem;color:var(--soft)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 48px;color:var(--soft);font-size:.93rem}
+dialog{width:min(1100px,96vw);height:min(720px,90vh);padding:0;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#000a}
+.bar{display:flex;gap:10px;align-items:center;padding:10px 14px;flex-wrap:wrap}
+.bar h3{margin:0;flex:1}
+.bar button{font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+#view{flex:1;min-height:0;position:relative;background:#aeb6c0;touch-action:none}
+#view canvas{display:block;position:absolute;inset:0}
+#status{position:absolute;left:14px;bottom:10px;z-index:1;color:#14181d;font-size:.85rem;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Freie 3D-Modelle für deine Stadt</h1>
+<p>Busse, Autos, Züge, Trams und Brunnen im Format glTF. Selbst gebaut, ohne Fotos, Scans oder Texturen. Frei verwendbar, auch kommerziell, mit Nennung von 3dcity.live (CC BY 4.0).</p>
+<a class="cta" href="https://3dcity.live">Live erleben auf 3dcity.live →</a>
+<span class="cta-note">Dort fahren und stehen diese Modelle in 3D-Stadtwelten.</span>
+</div></header>
+<nav><div class="wrap">%NAV%<a href="https://github.com/mvb78/3dcity-assets">GitHub</a></div></nav>
+<main class="wrap">
+%MAIN%
+</main>
+<footer><div class="wrap">
+Modelle und Bilder: <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, Skripte: MIT, 3D-Anzeige: <a href="vendor/LICENSE">three.js (MIT)</a>.<br>
+<a href="https://3dcity.live">3dcity.live</a> · <a href="https://3dcity.live/impressum">Impressum</a> · <a href="https://3dcity.live/datenschutz">Datenschutz</a>
+</div></footer>
+<dialog id="dlg" aria-labelledby="title">
+<div class="bar"><h3 id="title"></h3><button id="slim" type="button">Schlank</button><button id="fine" type="button">Fein</button><button id="close" type="button">Schließen</button></div>
+<div id="view"><span id="status" role="status"></span></div>
+</dialog>
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+
+const items = %DATA%;
+const $ = (id) => document.getElementById(id);
+const dlg = $("dlg"), view = $("view"), loader = new GLTFLoader();
+let renderer, scene, camera, controls, model, item, run = 0;
+
+function setup() {
+  renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 0.8;
+  view.append(renderer.domElement);
+  scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xaeb6c0);
+  scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+  const sun = new THREE.DirectionalLight(0xffffff, 1.4);
+  sun.position.set(4, 8, 5);
+  scene.add(sun);
+  camera = new THREE.PerspectiveCamera(35, 1, 0.1, 2000);
+  controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  new ResizeObserver(resize).observe(view);
+}
+
+function resize() {
+  const { clientWidth: w, clientHeight: h } = view;
+  if (!w || !h) return;
+  renderer.setSize(w, h);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+
+function frame() {
+  const box = new THREE.Box3().setFromObject(model);
+  const ball = box.getBoundingSphere(new THREE.Sphere());
+  const half = Math.atan(Math.tan((camera.fov * Math.PI) / 360) * Math.min(1, camera.aspect));
+  const dist = (ball.radius / Math.sin(half)) * 0.9;
+  // vehicles look along +x, fountains along +z
+  const fountain = item.image.includes("brunnen");
+  const dir = new THREE.Vector3(...(fountain ? [0.45, 0.5, 1] : [1, 0.42, 0.85])).normalize();
+  controls.target.copy(ball.center);
+  camera.position.copy(ball.center).addScaledVector(dir, dist);
+  controls.maxDistance = dist * 3;
+  controls.update();
+}
+
+async function show(fine, reframe) {
+  const me = ++run;
+  $("slim").setAttribute("aria-pressed", String(!fine));
+  $("fine").setAttribute("aria-pressed", String(fine));
+  $("status").textContent = "Lädt …";
+  const files = [item[fine ? "fine" : "slim"]].flat();
+  try {
+    const loaded = await Promise.all(files.map((f) => loader.loadAsync(f)));
+    if (me !== run) return;
+    const group = new THREE.Group();
+    for (const [file, x, turned] of item.parts) {
+      const part = loaded[file].scene.clone();
+      part.position.x = x;
+      if (turned) part.rotation.y = Math.PI;
+      group.add(part);
+    }
+    let tris = 0;
+    group.traverse((o) => {
+      if (!o.isMesh) return;
+      tris += (o.geometry.index ?? o.geometry.attributes.position).count / 3;
+      if (o.material.name === "jet") Object.assign(o.material, { transparent: true, opacity: 0.55, depthWrite: false });
+    });
+    if (model) scene.remove(model);
+    model = group;
+    scene.add(model);
+    if (reframe) frame();
+    $("status").textContent = `${Math.round(tris).toLocaleString("de-DE")} Dreiecke · ziehen zum Drehen`;
+  } catch (err) {
+    console.error(err);
+    if (me === run) $("status").textContent = "Das Modell konnte nicht geladen werden.";
+  }
+}
+
+document.querySelectorAll(".shot").forEach((b) => b.addEventListener("click", () => {
+  item = items[Number(b.dataset.i)];
+  $("title").textContent = item.name;
+  dlg.showModal();
+  try {
+    if (!renderer) setup();
+  } catch (err) {
+    console.error(err);
+    $("status").textContent = "Dein Browser unterstützt keine 3D-Ansicht (WebGL).";
+    return;
+  }
+  if (model) scene.remove(model);
+  model = null;
+  resize();
+  renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+  show(true, true);
+}));
+$("slim").onclick = () => show(false, false);
+$("fine").onclick = () => show(true, false);
+$("close").onclick = () => dlg.close();
+// the event fires late: a dialog opened again in between must keep running
+dlg.addEventListener("close", () => { if (dlg.open) return; run++; renderer?.setAnimationLoop(null); });
+</script>
+</body>
+</html>
