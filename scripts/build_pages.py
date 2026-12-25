@@ -18,7 +18,7 @@ md = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
 body = md[md.index("## Busse"):md.index("## Selbst erzeugen")]
 
 # whole trains are assembled in the viewer from their cars: [file, position along x, turned around]
-TRAINS = {"emu": ("emu", 27.0), "tram": ("tram", 10.32)}
+TRAINS = {"emu": ("emu", 27.0), "deck": ("deck", 27.0), "tram": ("tram", 10.32)}
 
 sections = []
 for block in re.split(r"^## ", body, flags=re.M)[1:]:

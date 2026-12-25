@@ -94,6 +94,28 @@ Durchgehendes Fensterband, zwei Doppeltüren je Seite und Wagenübergänge.
 
 [`emu-mid.glb`](models/trains/emu-mid.glb) (3.264 Dreiecke) · [`emu-mid-max.glb`](models/trains/emu-mid-max.glb) (24.224)
 
+### Doppelstockzug
+
+![Doppelstockzug](img/deck.jpg)
+
+Zwei Fensterreihen und Niederflur zwischen den Drehgestellen, aus zwei Steuerwagen und Mittelwagen.
+
+### Doppelstock-Steuerwagen
+
+![Doppelstock-Steuerwagen](img/deck-cab.jpg)
+
+Doppelstöckiger Wagen mit Führerstand, Zugzielanzeige und Stromabnehmer.
+
+[`deck-cab.glb`](models/trains/deck-cab.glb) (5.944 Dreiecke) · [`deck-cab-max.glb`](models/trains/deck-cab-max.glb) (25.052)
+
+### Doppelstock-Mittelwagen
+
+![Doppelstock-Mittelwagen](img/deck-mid.jpg)
+
+Zwei durchgehende Fensterbänder, Türen tief am Bahnsteig und Wagenübergänge.
+
+[`deck-mid.glb`](models/trains/deck-mid.glb) (5.568 Dreiecke) · [`deck-mid-max.glb`](models/trains/deck-mid-max.glb) (23.404)
+
 ### Güterzuglok
 
 ![Güterzuglok](img/loco.jpg)
@@ -109,6 +131,14 @@ Vierachsige Ellok mit zwei Führerständen, Lüftungsgittern, Puffern und zwei S
 Tragwagen mit 40-Fuß-Container. Der Container ist ein eigenes Teil und lässt sich einzeln einfärben.
 
 [`wagon.glb`](models/trains/wagon.glb) (1.784 Dreiecke) · [`wagon-max.glb`](models/trains/wagon-max.glb) (23.512)
+
+### Kesselwagen
+
+![Kesselwagen](img/tank.jpg)
+
+Vierachsiger Kesselwagen mit Dom, Leitern und Gefahrgutband.
+
+[`tank.glb`](models/trains/tank.glb) (1.880 Dreiecke) · [`tank-max.glb`](models/trains/tank-max.glb) (15.840)
 
 ## Autos, Transporter und Lkw
 
@@ -271,7 +301,7 @@ blender -b --factory-startup -P scripts/build_bus.py
 blender -b --factory-startup -P scripts/build_cars.py
 blender -b --factory-startup -P scripts/build_trains.py
 blender -b --factory-startup -P scripts/build_fountains.py
-blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu
+blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu deck
 python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README
 ```
 

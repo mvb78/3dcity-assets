@@ -2,7 +2,7 @@
 
     blender -b --factory-startup -P scripts/build_cars.py -- [outdir] [name ...]
 
-Writes <name>.glb (slim) and <name>-max.glb (fine) per vehicle.
+Writes <name>.glb (slim, lite and normal tier) and <name>-max.glb (gfx=max) per vehicle.
 Every body is one control cage lofted along the length; the max model is the same cage,
 subdivided. Parts are told apart by their material names.
 """

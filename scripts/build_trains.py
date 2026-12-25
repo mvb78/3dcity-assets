@@ -2,10 +2,10 @@
 
     blender -b --factory-startup -P scripts/build_trains.py -- [outdir] [name ...]
 
-Writes <name>.glb (slim) and <name>-max.glb (fine): electric
-multiple unit (cab car, middle car), freight locomotive, container wagon, tram (cab section,
+Writes <name>.glb (slim, lite and normal tier) and <name>-max.glb (gfx=max): electric
+multiple unit (cab car, middle car), double-deck unit (cab car, middle car), freight locomotive, container wagon, tank wagon, tram (cab section,
 middle section). The materials paint/front/stripe (trains) and lower/upper (trams) take the
-colours of an operator; the container is its own node, so every wagon can carry another colour.
+colours of the city; the container is its own node, so every wagon can carry another colour.
 z = 0 is the top of the rail.
 """
 import math
@@ -273,6 +273,67 @@ def emu(k, cab):
             k.rod("steel", (10.15, m.y + s * 0.05, 1.10), (10.15, m.y + s * 0.05, 2.35), 0.016, 8)
 
 
+# -------------------------------------------------------------------- double deck
+def deck(k, cab):
+    """Double-deck car: two rows of windows, low floor between the bogies, 4.6 m high."""
+    hi, H, w = k.hi, 13.2, 1.40
+    zs = [0.55, 0.65, 0.95, 1.15, 1.40, 2.20, 2.55, 2.85, 3.05, 3.75, 3.98, 4.28, 4.48, 4.60]
+    ins = [0.10, 0, 0, 0, 0, 0, 0, 0, 0.02, 0.08, 0.14, 0.34, 0.60, 0.95]
+    off = [-0.30, -0.08, 0.0, -0.04, -0.20, -0.62, -0.82, -1.00, -1.12, -1.55, -1.72, -2.05, -2.45, -2.95] if cab else [0] * 14
+    lv = list(zip(zs, ins, off, [0] * 14))
+    doors = [(-9.0, -7.7), (5.6, 6.9)] if cab else [(-9.0, -7.7), (7.7, 9.0)]
+    low = bays(-7.3, 5.2, 8) if cab else bays(-7.3, 7.3, 9)
+    top = bays(-9.6, 8.6, 12) if cab else bays(-9.6, 9.6, 13)
+    ends = [(-12.4, -9.9)] + ([] if cab else [(9.9, 12.4)])
+    panes = low + ends
+    cabwin = (9.55, 10.35)
+
+    def extra(m, name, i, cnt, za, zb):
+        front = name in ("F", "FR", "FL") and not (name == "FL" and i == cnt - 1)
+        flat = name in "RL" and i < cnt - 1
+        upper = za >= 3.05 - 1e-3 and zb <= 3.75 + 1e-3
+        if upper and flat:
+            for q, (a, b) in enumerate(top):
+                if a < m.x < b:
+                    return "glass", ("win", name, 100 + q)
+            if top[0][0] < m.x < top[-1][1]:
+                return "gloss"
+        if not cab:
+            return None
+        if abs(za - 2.85) < 1e-3 or (za >= 3.05 - 1e-3 and zb <= 3.75 + 1e-3):
+            if front:
+                return "screen", ("screen",)
+        if abs(za - 1.40) < 1e-3 and cabwin[0] < m.x < cabwin[1]:
+            return "glass", ("win", name, "cab")
+        if front and za >= 1.15 - 1e-3 and zb <= 1.40 + 1e-3 and abs(m.y) > 0.62:
+            return "gloss", ("head", m.y > 0)
+        if front:
+            return "front"
+        return None
+
+    edges = [v for p in top for v in p] + (list(cabwin) if cab else [])
+    ob = k.coach(-H, H, lv, w, doors, panes, (0.65, 1.40, 2.20), ("paint", "paint", "front"), nose=cab,
+                 band=(2.55, 2.85), edges=edges, extra=extra)
+    hit = k.probe(ob)
+    for x in (-10.4, 10.4):
+        k.bogie(x, w=1.02)
+    for x, lx in ((-2.8, 4.2), (2.4, 4.8)):
+        k.box("under", (lx, 2.3, 0.22), (x, 0, 0.46), 0.04 if hi else 0)
+    for x, lx, f in ((-8.0, 3.4, 2), (-1.0, 3.8, 3), (4.6, 2.4, 2)) if cab else ((-7.6, 3.4, 2), (0.0, 3.8, 3), (7.6, 3.4, 2)):
+        k.unit(x, 4.56, lx, 1.5, 0.16, f)
+    k.leaves(hit, doors, 0.65, 2.20, w)
+    k.gangway(-H, -1, 1.10, 1.15, 3.9, 0.30)
+    if not cab:
+        k.gangway(H, 1, 1.10, 1.15, 3.9, 0.30)
+        return
+    k.panto(-4.4, 4.60, 5.92, 1)
+    k.cyl("dark", 0.15, 0.46, (H + 0.02, 0, 0.80), "X", 20 if hi else 8)
+    k.lamps(hit, H, 1.30, (0.86, 1.03) if hi else (0.94,), 0.072 if hi else 0.10)
+    k.lamps(hit, H, 1.20, (0.66,), 0.045 if hi else 0.055, mat="tail")
+    p = hit((20, 0, 3.86), (-1, 0, 0))
+    k.box("disp", (0.02, 0.74, 0.13), (p.x + 0.006, 0, 3.86), 0, ("Y", -0.6))
+
+
 # -------------------------------------------------------------------- locomotive
 def loco(k):
     hi, H, w = k.hi, 9.45, 1.46
@@ -414,6 +475,51 @@ def wagon(k):
             k.box("box", (0.20, 2 * w - 0.30, 0.02), (-L + 0.4 + (2 * L - 0.8) * i / 23, 0, z1 - 0.028), 0.006)
 
 
+# -------------------------------------------------------------------- tank wagon
+def tank(k):
+    """Four-axle tank wagon, same length over buffers as the container wagon."""
+    hi, H = k.hi, 9.55
+    n = 40 if hi else 16
+    for s in (-1, 1):
+        k.box("dark", (2 * H, 0.14, 0.24), (0, s * 1.05, 1.04), 0.02 if hi else 0)
+    for x in (-H + 0.12, -7.0, 7.0, H - 0.12):
+        k.box("dark", (0.24, 2.3, 0.20), (x, 0, 1.03), 0.02 if hi else 0)
+    k.box("dark", (2 * H - 0.3, 0.42, 0.26), (0, 0, 1.0))
+    for d in (-1, 1):
+        k.bogie(d * 7.0, R=0.46, base=1.8, w=1.0, top=0.95)
+        k.box("dark", (0.16, 2.6, 0.34), (d * H, 0, 1.03), 0.03 if hi else 0)
+        k.box("steel", (0.24, 0.07, 0.10), (d * (H + 0.16), 0, 1.02))
+        for s in (-1, 1):
+            k.cyl("dark", 0.09, 0.30, (d * (H + 0.12), s * 0.875, 1.04), "X", 16 if hi else 8)
+            k.cyl("steel", 0.21, 0.05, (d * (H + 0.28), s * 0.875, 1.04), "X", 24 if hi else 10)
+            k.box("tail", (0.03, 0.12, 0.12), (d * (H + 0.085), s * 1.18, 1.05))
+        # saddle under the barrel
+        k.box("dark", (0.9, 2.0, 0.55), (d * 6.6, 0, 1.40), 0.05 if hi else 0)
+    # barrel with dished ends
+    R, z, L = 1.40, 2.66, 8.55
+    k.cyl("paint", R, 2 * L, (0, 0, z), "X", n)
+    for d in (-1, 1):
+        for x, r_in, r_out in ((L + 0.11, R, R * 0.86), (L + 0.32, R * 0.86, R * 0.55)):
+            a, b = (r_in, r_out) if d > 0 else (r_out, r_in)          # r at the -x end, r2 at the +x end
+            k.cyl("paint", a, 0.22, (d * x, 0, z), "X", n, r2=b)
+    for x in (-5.7, -2.85, 2.85, 5.7):                                   # weld seams
+        k.cyl("roof", R + 0.008, 0.05, (x, 0, z), "X", n)
+    k.cyl("yellow", R + 0.012, 0.30, (0, 0, z), "X", n)                  # band: dangerous goods
+    k.cyl("roof", 0.42, 0.30, (0, 0, z + R + 0.08), "Z", 24 if hi else 10)   # dome
+    k.box("steel", (1.6, 0.9, 0.05), (0, 0, z + R + 0.02))
+    k.cyl("dark", 0.10, 0.30, (0, 0, z - R - 0.10), "Z", 12 if hi else 8)    # drain valve
+    if hi:
+        for x in (-0.28, 0.28):                                          # ladder on both sides
+            for s in (-1, 1):
+                k.rod("steel", (x, s * 1.52, 1.20), (x, s * 1.46, z + R * 0.45), 0.022, 8)
+                k.rod("steel", (x, s * 1.46, z + R * 0.45), (x, s * 0.55, z + R + 0.05), 0.022, 8)
+        for s in (-1, 1):
+            for q in range(6):
+                k.box("steel", (0.56, 0.05, 0.025), (0, s * 1.50, 1.40 + 0.30 * q))
+            k.box("box", (0.5, 0.02, 0.36), (3.6, s * 1.40, 2.20))        # placard
+            k.box("yellow", (0.40, 0.02, 0.28), (-3.6, s * 1.40, 2.20))
+
+
 # -------------------------------------------------------------------- tram
 def tram(k, cab):
     hi, w = k.hi, 1.325
@@ -473,7 +579,8 @@ def tram(k, cab):
     k.box("dark", (0.35, 1.3, 0.16), (H - 0.45, 0, 0.24), 0.04 if hi else 0)
 
 
-BUILD = {"emu-cab": lambda k: emu(k, True), "emu-mid": lambda k: emu(k, False), "loco": loco, "wagon": wagon,
+BUILD = {"emu-cab": lambda k: emu(k, True), "emu-mid": lambda k: emu(k, False),
+         "deck-cab": lambda k: deck(k, True), "deck-mid": lambda k: deck(k, False), "loco": loco, "wagon": wagon, "tank": tank,
          "tram-cab": lambda k: tram(k, True), "tram-mid": lambda k: tram(k, False)}
 os.makedirs(OUT, exist_ok=True)
 for name in ARGS[1:] or BUILD:

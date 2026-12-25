@@ -123,6 +123,50 @@
    ]
   },
   {
+   "id": "deck",
+   "name": "Doppelstockzug",
+   "category": "Züge",
+   "description": "Zwei Fensterreihen und Niederflur zwischen den Drehgestellen, aus zwei Steuerwagen und Mittelwagen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#deck",
+   "image": "https://mvb78.github.io/3dcity-assets/img/deck.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab-max.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid-max.glb"
+   ]
+  },
+  {
+   "id": "deck-cab",
+   "name": "Doppelstock-Steuerwagen",
+   "category": "Züge",
+   "description": "Doppelstöckiger Wagen mit Führerstand, Zugzielanzeige und Stromabnehmer.",
+   "page": "https://mvb78.github.io/3dcity-assets/#deck-cab",
+   "image": "https://mvb78.github.io/3dcity-assets/img/deck-cab.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab-max.glb"
+   ]
+  },
+  {
+   "id": "deck-mid",
+   "name": "Doppelstock-Mittelwagen",
+   "category": "Züge",
+   "description": "Zwei durchgehende Fensterbänder, Türen tief am Bahnsteig und Wagenübergänge.",
+   "page": "https://mvb78.github.io/3dcity-assets/#deck-mid",
+   "image": "https://mvb78.github.io/3dcity-assets/img/deck-mid.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid-max.glb"
+   ]
+  },
+  {
    "id": "loco",
    "name": "Güterzuglok",
    "category": "Züge",
@@ -148,6 +192,20 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/wagon-max.glb"
+   ]
+  },
+  {
+   "id": "tank",
+   "name": "Kesselwagen",
+   "category": "Züge",
+   "description": "Vierachsiger Kesselwagen mit Dom, Leitern und Gefahrgutband.",
+   "page": "https://mvb78.github.io/3dcity-assets/#tank",
+   "image": "https://mvb78.github.io/3dcity-assets/img/tank.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tank.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tank-max.glb"
    ]
   },
   {

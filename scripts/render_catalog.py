@@ -2,7 +2,7 @@
 
     blender -b --factory-startup -P scripts/render_catalog.py -- <outdir> <name> ...
 
-A name is a model file without `.glb` (the fine version is rendered), or `emu` / `tram` for a
+A name is a model file without `.glb` (the fine version is rendered), or `emu` / `deck` / `tram` for a
 whole train of cab, middle and cab section.
 """
 import math
@@ -17,7 +17,7 @@ MODELS = os.path.join(HERE, "../models")
 OUT, *NAMES = sys.argv[sys.argv.index("--") + 1:]
 PAINT = {"compact": (0.02, 0.16, 0.30), "coupe": (0.45, 0.015, 0.02), "estate": (0.05, 0.10, 0.075), "hatchback-sports": (0.62, 0.20, 0.01),
          "mpv": (0.20, 0.23, 0.26), "sedan": (0.03, 0.05, 0.12), "sedan-sports": (0.50, 0.50, 0.50), "suv": (0.30, 0.055, 0.03), "suv-luxury": (0.012, 0.013, 0.015),
-         "van": (0.62, 0.62, 0.60), "truck": (0.03, 0.14, 0.35), "garbage-truck": (0.75, 0.22, 0.01), "wagon": (0.04, 0.16, 0.34)}
+         "van": (0.62, 0.62, 0.60), "truck": (0.03, 0.14, 0.35), "garbage-truck": (0.75, 0.22, 0.01), "tank": (0.025, 0.028, 0.032), "wagon": (0.04, 0.16, 0.34)}
 
 
 def path(name):
@@ -41,8 +41,8 @@ def load(name, M=Matrix()):
 def shot(name):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s = bpy.context.scene
-    if name in ("emu", "tram"):
-        half = 13.2 if name == "emu" else 4.86
+    if name in ("emu", "deck", "tram"):
+        half = 4.86 if name == "tram" else 13.2
         step = 2 * half + 0.6
         obs = load(f"{name}-cab", Matrix.Translation((step, 0, 0))) + load(f"{name}-mid") + load(f"{name}-cab", Matrix.Translation((-step, 0, 0)) @ Matrix.Rotation(math.pi, 4, "Z"))
     else:
