@@ -6,7 +6,7 @@
 **[Galerie mit 3D-Ansicht und Download](https://mvb78.github.io/3dcity-assets/)**
 
 Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
-Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
+Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Michael van Bonn und [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
 *Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams and fountains. Models CC BY 4.0, scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
 
@@ -275,6 +275,6 @@ python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README
 
 ## Lizenz
 
-- **Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von [3dcity.live](https://3dcity.live), CC BY 4.0“*.
+- **Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von Michael van Bonn, [3dcity.live](https://3dcity.live), CC BY 4.0“*.
 - **Skripte** (`scripts/`): [MIT](scripts/LICENSE).
 - **3D-Anzeige der Galerie** (`vendor/`): three.js, [MIT](vendor/LICENSE).
