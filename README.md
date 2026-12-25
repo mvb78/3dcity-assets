@@ -10,6 +10,8 @@ Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Mich
 
 *Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams and fountains. Models CC BY 4.0, scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
 
+Für Programme und KI-Assistenten: [`llms.txt`](llms.txt) und [`models.json`](models.json).
+
 ## Verwenden
 
 Lade die gewünschte `.glb` aus [`models/`](models/) herunter und importiere sie, zum Beispiel in Blender, three.js, Godot oder Unity.

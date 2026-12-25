@@ -1,0 +1,406 @@
+{
+ "title": "Freie 3D-Modelle von 3dcity.live",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Michael van Bonn, 3dcity.live, CC BY 4.0",
+ "website": "https://3dcity.live",
+ "format": "glTF 2.0 binary (.glb)",
+ "units": "metres, Y up; vehicles and trains face +X, fountains face +Z",
+ "models": [
+  {
+   "id": "solo-bus",
+   "name": "Solobus, 12 m",
+   "category": "Busse",
+   "description": "Niederflur-Stadtbus mit zwei Türen auf der Bordsteinseite, Dachaufbauten, Spiegeln und Liniendisplay. Lack und Zierstreifen lassen sich frei einfärben.",
+   "page": "https://mvb78.github.io/3dcity-assets/#solo-bus",
+   "image": "https://mvb78.github.io/3dcity-assets/img/solo-bus.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/buses/solo-bus.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/buses/solo-bus-max.glb"
+   ]
+  },
+  {
+   "id": "articulated-bus",
+   "name": "Gelenkbus, 18 m",
+   "category": "Busse",
+   "description": "Wie der Solobus, mit Faltenbalg, drei Achsen und drei Türen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#articulated-bus",
+   "image": "https://mvb78.github.io/3dcity-assets/img/articulated-bus.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/buses/articulated-bus.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/buses/articulated-bus-max.glb"
+   ]
+  },
+  {
+   "id": "tram",
+   "name": "Straßenbahn, dreiteilig",
+   "category": "Straßenbahn",
+   "description": "Ein Zug aus zwei Endwagen und einem Mittelwagen mit Stromabnehmer. Niederflur, Doppeltüren auf beiden Seiten, Farben frei wählbar.",
+   "page": "https://mvb78.github.io/3dcity-assets/#tram",
+   "image": "https://mvb78.github.io/3dcity-assets/img/tram.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb"
+   ]
+  },
+  {
+   "id": "tram-cab",
+   "name": "Endwagen",
+   "category": "Straßenbahn",
+   "description": "Gerundete Fahrerkabine mit großer Frontscheibe, Display, Scheinwerfern, Rücklichtern und Wischer.",
+   "page": "https://mvb78.github.io/3dcity-assets/#tram-cab",
+   "image": "https://mvb78.github.io/3dcity-assets/img/tram-cab.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb"
+   ]
+  },
+  {
+   "id": "tram-mid",
+   "name": "Mittelwagen",
+   "category": "Straßenbahn",
+   "description": "Mit Faltenbälgen an beiden Enden, Klimageräten und Stromabnehmer.",
+   "page": "https://mvb78.github.io/3dcity-assets/#tram-mid",
+   "image": "https://mvb78.github.io/3dcity-assets/img/tram-mid.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb"
+   ]
+  },
+  {
+   "id": "emu",
+   "name": "Elektrotriebzug",
+   "category": "Züge",
+   "description": "Regional- und Fernzug aus zwei Steuerwagen und Mittelwagen. Mittelwagen lassen sich beliebig oft einfügen, die Farben sind frei wählbar.",
+   "page": "https://mvb78.github.io/3dcity-assets/#emu",
+   "image": "https://mvb78.github.io/3dcity-assets/img/emu.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb",
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb"
+   ]
+  },
+  {
+   "id": "emu-cab",
+   "name": "Steuerwagen",
+   "category": "Züge",
+   "description": "Schräge Nase mit Führerstand, Zugzielanzeige, Kupplung, Drehgestellen und Unterflurkästen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#emu-cab",
+   "image": "https://mvb78.github.io/3dcity-assets/img/emu-cab.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb"
+   ]
+  },
+  {
+   "id": "emu-mid",
+   "name": "Mittelwagen",
+   "category": "Züge",
+   "description": "Durchgehendes Fensterband, zwei Doppeltüren je Seite und Wagenübergänge.",
+   "page": "https://mvb78.github.io/3dcity-assets/#emu-mid",
+   "image": "https://mvb78.github.io/3dcity-assets/img/emu-mid.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb"
+   ]
+  },
+  {
+   "id": "loco",
+   "name": "Güterzuglok",
+   "category": "Züge",
+   "description": "Vierachsige Ellok mit zwei Führerständen, Lüftungsgittern, Puffern und zwei Stromabnehmern.",
+   "page": "https://mvb78.github.io/3dcity-assets/#loco",
+   "image": "https://mvb78.github.io/3dcity-assets/img/loco.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/loco.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/loco-max.glb"
+   ]
+  },
+  {
+   "id": "wagon",
+   "name": "Containerwagen",
+   "category": "Züge",
+   "description": "Tragwagen mit 40-Fuß-Container. Der Container ist ein eigenes Teil und lässt sich einzeln einfärben.",
+   "page": "https://mvb78.github.io/3dcity-assets/#wagon",
+   "image": "https://mvb78.github.io/3dcity-assets/img/wagon.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/wagon.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/trains/wagon-max.glb"
+   ]
+  },
+  {
+   "id": "sedan",
+   "name": "Limousine",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Viertürige Limousine mit Stufenheck.",
+   "page": "https://mvb78.github.io/3dcity-assets/#sedan",
+   "image": "https://mvb78.github.io/3dcity-assets/img/sedan.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-max.glb"
+   ]
+  },
+  {
+   "id": "sedan-sports",
+   "name": "Sportlimousine",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Flachere und längere Limousine.",
+   "page": "https://mvb78.github.io/3dcity-assets/#sedan-sports",
+   "image": "https://mvb78.github.io/3dcity-assets/img/sedan-sports.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-sports.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-sports-max.glb"
+   ]
+  },
+  {
+   "id": "coupe",
+   "name": "Coupé",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Zweitüriges Coupé mit niedrigem Dach.",
+   "page": "https://mvb78.github.io/3dcity-assets/#coupe",
+   "image": "https://mvb78.github.io/3dcity-assets/img/coupe.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/coupe.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/coupe-max.glb"
+   ]
+  },
+  {
+   "id": "compact",
+   "name": "Kleinwagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Kurzer Fünftürer mit Steilheck.",
+   "page": "https://mvb78.github.io/3dcity-assets/#compact",
+   "image": "https://mvb78.github.io/3dcity-assets/img/compact.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/compact.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/compact-max.glb"
+   ]
+  },
+  {
+   "id": "hatchback-sports",
+   "name": "Sportlicher Kompaktwagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Kompaktwagen mit Schrägheck und flacher Front.",
+   "page": "https://mvb78.github.io/3dcity-assets/#hatchback-sports",
+   "image": "https://mvb78.github.io/3dcity-assets/img/hatchback-sports.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/hatchback-sports.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/hatchback-sports-max.glb"
+   ]
+  },
+  {
+   "id": "estate",
+   "name": "Kombi",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Langes Dach und großer Laderaum.",
+   "page": "https://mvb78.github.io/3dcity-assets/#estate",
+   "image": "https://mvb78.github.io/3dcity-assets/img/estate.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/estate.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/estate-max.glb"
+   ]
+  },
+  {
+   "id": "suv",
+   "name": "SUV",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Höherer Aufbau mit mehr Bodenfreiheit.",
+   "page": "https://mvb78.github.io/3dcity-assets/#suv",
+   "image": "https://mvb78.github.io/3dcity-assets/img/suv.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/suv.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/suv-max.glb"
+   ]
+  },
+  {
+   "id": "suv-luxury",
+   "name": "Großer SUV",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Längere und breitere SUV-Variante.",
+   "page": "https://mvb78.github.io/3dcity-assets/#suv-luxury",
+   "image": "https://mvb78.github.io/3dcity-assets/img/suv-luxury.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/suv-luxury.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/suv-luxury-max.glb"
+   ]
+  },
+  {
+   "id": "mpv",
+   "name": "Van für Familien",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Hoher Fünftürer mit kurzer Motorhaube.",
+   "page": "https://mvb78.github.io/3dcity-assets/#mpv",
+   "image": "https://mvb78.github.io/3dcity-assets/img/mpv.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/mpv.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/mpv-max.glb"
+   ]
+  },
+  {
+   "id": "van",
+   "name": "Transporter",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Geschlossener Kastenwagen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#van",
+   "image": "https://mvb78.github.io/3dcity-assets/img/van.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/van.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/van-max.glb"
+   ]
+  },
+  {
+   "id": "delivery",
+   "name": "Lieferwagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Langer Kastenwagen für die Zustellung.",
+   "page": "https://mvb78.github.io/3dcity-assets/#delivery",
+   "image": "https://mvb78.github.io/3dcity-assets/img/delivery.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/delivery.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/delivery-max.glb"
+   ]
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Limousine mit Dachschild.",
+   "page": "https://mvb78.github.io/3dcity-assets/#taxi",
+   "image": "https://mvb78.github.io/3dcity-assets/img/taxi.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/taxi.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/taxi-max.glb"
+   ]
+  },
+  {
+   "id": "police",
+   "name": "Polizeiwagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Streifenwagen mit Lichtbalken, ohne Wappen oder Schriftzüge.",
+   "page": "https://mvb78.github.io/3dcity-assets/#police",
+   "image": "https://mvb78.github.io/3dcity-assets/img/police.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/police.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/police-max.glb"
+   ]
+  },
+  {
+   "id": "ambulance",
+   "name": "Rettungswagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Hoher Kastenwagen mit Streifen und Blaulicht.",
+   "page": "https://mvb78.github.io/3dcity-assets/#ambulance",
+   "image": "https://mvb78.github.io/3dcity-assets/img/ambulance.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance-max.glb"
+   ]
+  },
+  {
+   "id": "truck",
+   "name": "Lkw",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Verteiler-Lkw mit Fahrerhaus und Kofferaufbau.",
+   "page": "https://mvb78.github.io/3dcity-assets/#truck",
+   "image": "https://mvb78.github.io/3dcity-assets/img/truck.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/truck.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/truck-max.glb"
+   ]
+  },
+  {
+   "id": "garbage-truck",
+   "name": "Müllwagen",
+   "category": "Autos, Transporter und Lkw",
+   "description": "Drei Achsen, Presscontainer und Schüttung am Heck, in Orange.",
+   "page": "https://mvb78.github.io/3dcity-assets/#garbage-truck",
+   "image": "https://mvb78.github.io/3dcity-assets/img/garbage-truck.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck-max.glb"
+   ]
+  },
+  {
+   "id": "karlsbrunnen",
+   "name": "Karlsbrunnen, Aachen",
+   "category": "Brunnen",
+   "description": "Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische.",
+   "page": "https://mvb78.github.io/3dcity-assets/#karlsbrunnen",
+   "image": "https://mvb78.github.io/3dcity-assets/img/karlsbrunnen.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb"
+   ]
+  },
+  {
+   "id": "tritonenbrunnen",
+   "name": "Tritonenbrunnen, Düsseldorf",
+   "category": "Brunnen",
+   "description": "Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln.",
+   "page": "https://mvb78.github.io/3dcity-assets/#tritonenbrunnen",
+   "image": "https://mvb78.github.io/3dcity-assets/img/tritonenbrunnen.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb"
+   ]
+  }
+ ]
+}

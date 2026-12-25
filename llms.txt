@@ -1,0 +1,56 @@
+# Freie 3D-Modelle von 3dcity.live (free 3D models)
+
+> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams and fountains by Michael van Bonn. Free to use, also commercially, under CC BY 4.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.
+
+Attribution: "3D models by Michael van Bonn, 3dcity.live (https://3dcity.live), CC BY 4.0"
+
+Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains face +Z. No textures, no UVs; recolour by material name (for example `paint`). Each model has a slim and a fine (`-max`) file.
+
+## Catalogue
+
+- [models.json](https://mvb78.github.io/3dcity-assets/models.json): machine-readable list with all file URLs
+- [Gallery](https://mvb78.github.io/3dcity-assets/): pictures and 3D viewer (German)
+- [Source and scripts](https://github.com/mvb78/3dcity-assets)
+
+## Busse
+
+- Solobus, 12 m: Niederflur-Stadtbus mit zwei Türen auf der Bordsteinseite, Dachaufbauten, Spiegeln und Liniendisplay. Lack und Zierstreifen lassen sich frei einfärben. Files: [solo-bus.glb](https://mvb78.github.io/3dcity-assets/models/buses/solo-bus.glb), [solo-bus-max.glb](https://mvb78.github.io/3dcity-assets/models/buses/solo-bus-max.glb)
+- Gelenkbus, 18 m: Wie der Solobus, mit Faltenbalg, drei Achsen und drei Türen. Files: [articulated-bus.glb](https://mvb78.github.io/3dcity-assets/models/buses/articulated-bus.glb), [articulated-bus-max.glb](https://mvb78.github.io/3dcity-assets/models/buses/articulated-bus-max.glb)
+
+## Straßenbahn
+
+- Straßenbahn, dreiteilig: Ein Zug aus zwei Endwagen und einem Mittelwagen mit Stromabnehmer. Niederflur, Doppeltüren auf beiden Seiten, Farben frei wählbar. Files: [tram-cab.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-cab.glb), [tram-mid.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-mid.glb), [tram-cab-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb), [tram-mid-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb)
+- Endwagen: Gerundete Fahrerkabine mit großer Frontscheibe, Display, Scheinwerfern, Rücklichtern und Wischer. Files: [tram-cab.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-cab.glb), [tram-cab-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb)
+- Mittelwagen: Mit Faltenbälgen an beiden Enden, Klimageräten und Stromabnehmer. Files: [tram-mid.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-mid.glb), [tram-mid-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb)
+
+## Züge
+
+- Elektrotriebzug: Regional- und Fernzug aus zwei Steuerwagen und Mittelwagen. Mittelwagen lassen sich beliebig oft einfügen, die Farben sind frei wählbar. Files: [emu-cab.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-cab.glb), [emu-mid.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-mid.glb), [emu-cab-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb), [emu-mid-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb)
+- Steuerwagen: Schräge Nase mit Führerstand, Zugzielanzeige, Kupplung, Drehgestellen und Unterflurkästen. Files: [emu-cab.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-cab.glb), [emu-cab-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb)
+- Mittelwagen: Durchgehendes Fensterband, zwei Doppeltüren je Seite und Wagenübergänge. Files: [emu-mid.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-mid.glb), [emu-mid-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb)
+- Güterzuglok: Vierachsige Ellok mit zwei Führerständen, Lüftungsgittern, Puffern und zwei Stromabnehmern. Files: [loco.glb](https://mvb78.github.io/3dcity-assets/models/trains/loco.glb), [loco-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/loco-max.glb)
+- Containerwagen: Tragwagen mit 40-Fuß-Container. Der Container ist ein eigenes Teil und lässt sich einzeln einfärben. Files: [wagon.glb](https://mvb78.github.io/3dcity-assets/models/trains/wagon.glb), [wagon-max.glb](https://mvb78.github.io/3dcity-assets/models/trains/wagon-max.glb)
+
+## Autos, Transporter und Lkw
+
+- Limousine: Viertürige Limousine mit Stufenheck. Files: [sedan.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/sedan.glb), [sedan-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-max.glb)
+- Sportlimousine: Flachere und längere Limousine. Files: [sedan-sports.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-sports.glb), [sedan-sports-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-sports-max.glb)
+- Coupé: Zweitüriges Coupé mit niedrigem Dach. Files: [coupe.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/coupe.glb), [coupe-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/coupe-max.glb)
+- Kleinwagen: Kurzer Fünftürer mit Steilheck. Files: [compact.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/compact.glb), [compact-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/compact-max.glb)
+- Sportlicher Kompaktwagen: Kompaktwagen mit Schrägheck und flacher Front. Files: [hatchback-sports.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/hatchback-sports.glb), [hatchback-sports-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/hatchback-sports-max.glb)
+- Kombi: Langes Dach und großer Laderaum. Files: [estate.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/estate.glb), [estate-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/estate-max.glb)
+- SUV: Höherer Aufbau mit mehr Bodenfreiheit. Files: [suv.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/suv.glb), [suv-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/suv-max.glb)
+- Großer SUV: Längere und breitere SUV-Variante. Files: [suv-luxury.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/suv-luxury.glb), [suv-luxury-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/suv-luxury-max.glb)
+- Van für Familien: Hoher Fünftürer mit kurzer Motorhaube. Files: [mpv.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/mpv.glb), [mpv-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/mpv-max.glb)
+- Transporter: Geschlossener Kastenwagen. Files: [van.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/van.glb), [van-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/van-max.glb)
+- Lieferwagen: Langer Kastenwagen für die Zustellung. Files: [delivery.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/delivery.glb), [delivery-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/delivery-max.glb)
+- Taxi: Limousine mit Dachschild. Files: [taxi.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/taxi.glb), [taxi-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/taxi-max.glb)
+- Polizeiwagen: Streifenwagen mit Lichtbalken, ohne Wappen oder Schriftzüge. Files: [police.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/police.glb), [police-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/police-max.glb)
+- Rettungswagen: Hoher Kastenwagen mit Streifen und Blaulicht. Files: [ambulance.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance.glb), [ambulance-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance-max.glb)
+- Lkw: Verteiler-Lkw mit Fahrerhaus und Kofferaufbau. Files: [truck.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/truck.glb), [truck-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/truck-max.glb)
+- Müllwagen: Drei Achsen, Presscontainer und Schüttung am Heck, in Orange. Files: [garbage-truck.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck.glb), [garbage-truck-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck-max.glb)
+
+## Brunnen
+
+- Karlsbrunnen, Aachen: Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische. Files: [karlsbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen.glb), [karlsbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb)
+- Tritonenbrunnen, Düsseldorf: Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln. Files: [tritonenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen.glb), [tritonenbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb)

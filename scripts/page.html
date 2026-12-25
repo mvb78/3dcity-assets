@@ -4,9 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:,">
-<title>Freie 3D-Modelle · 3dcity.live</title>
+<title>Freie 3D-Modelle (GLB/glTF): Busse, Autos, Züge, Trams · 3dcity.live</title>
 <meta name="author" content="Michael van Bonn">
-<meta name="description" content="Freie 3D-Modelle (glTF) von Bussen, Autos, Zügen, Trams und Brunnen. CC BY 4.0.">
+<meta name="description" content="Kostenlose 3D-Modelle als GLB zum Download: Busse, Autos, Lkw, Züge, Straßenbahn und Brunnen. CC BY 4.0, auch kommerziell. Mit 3D-Ansicht im Browser.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="%BASE%">
+<link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
+<link rel="alternate" type="text/plain" href="%BASE%llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="%BASE%models.json" title="Modellkatalog">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3DCITY.LIVE">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="%BASE%">
+<meta property="og:title" content="Freie 3D-Modelle für deine Stadt">
+<meta property="og:description" content="Busse, Autos, Züge, Trams und Brunnen als GLB. Kostenlos, CC BY 4.0.">
+<meta property="og:image" content="%BASE%img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gerenderte 3D-Modelle: Bus, Tram, Zug, Autos und Brunnen">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">%JSONLD%</script>
 <style>
 :root{--bg:#eef0f2;--card:#fff;--ink:#14181d;--soft:#56616d;--line:#d9dee3;--accent:#c8102e;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1f25;--ink:#eef1f4;--soft:#a0abb7;--line:#2b333c;--accent:#ff5a6e}}
@@ -19,6 +36,7 @@ header{padding:56px 0 24px}
 h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
 header p{max-width:62ch;color:var(--soft);margin:0 0 24px}
 .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem;padding:14px 22px;border-radius:10px}
+header p.en{margin:18px 0 0;font-size:.9rem}
 .cta-note{display:block;margin-top:8px;color:var(--soft);font-size:.9rem}
 nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:20px;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
@@ -54,6 +72,7 @@ dialog::backdrop{background:#000a}
 <p>Busse, Autos, Züge, Trams und Brunnen im Format glTF. Selbst gebaut, ohne Fotos, Scans oder Texturen. Frei verwendbar, auch kommerziell, mit Nennung von Michael van Bonn und 3dcity.live (CC BY 4.0).</p>
 <a class="cta" href="https://3dcity.live">Live erleben auf 3dcity.live →</a>
 <span class="cta-note">Dort fahren und stehen diese Modelle in 3D-Stadtwelten.</span>
+<p lang="en" class="en">Free 3D models (GLB/glTF) of buses, cars, trucks, trains, trams and fountains, CC BY 4.0. Machine-readable: <a href="llms.txt">llms.txt</a>, <a href="models.json">models.json</a>.</p>
 </div></header>
 <nav><div class="wrap">%NAV%<a href="https://github.com/mvb78/3dcity-assets">GitHub</a></div></nav>
 <main class="wrap">
