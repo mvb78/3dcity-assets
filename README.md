@@ -1,0 +1,276 @@
+# 3D-Modelle: Busse, Autos, Züge, Trams und Brunnen
+
+> ### 🏙️ Diese Modelle fahren und stehen in den 3D-Stadtwelten von **[3dcity.live](https://3dcity.live)**
+> Schau sie dir dort in Bewegung an: **https://3dcity.live**
+
+Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
+Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
+
+*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams and fountains. Models CC BY 4.0, scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
+
+## Verwenden
+
+Lade die gewünschte `.glb` aus [`models/`](models/) herunter und importiere sie, zum Beispiel in Blender, three.js, Godot oder Unity.
+
+- Jedes Modell gibt es schlank (`name.glb`) und fein (`name-max.glb`). Die Bilder zeigen die feine Fassung.
+- Maße in Metern, Y zeigt nach oben. Fahrzeuge und Züge blicken nach +X, Brunnen nach +Z.
+- Keine Texturen und keine UVs. Farben ändert man über die Materialnamen (zum Beispiel `paint`).
+- Die Teile heißen `rolle-material`, zum Beispiel `glass-glass` oder `lit-lamp`.
+- Die Fahrzeuge und Züge sind markenlose Formen ohne Logos. Die Brunnen sind freie Nachbildungen, keine maßgetreuen Kopien.
+
+## Busse
+
+Dateien: [`models/buses/`](models/buses/), Skript: [`scripts/build_bus.py`](scripts/build_bus.py)
+
+### Solobus, 12 m
+
+![Solobus, 12 m](img/solo-bus.jpg)
+
+Niederflur-Stadtbus mit zwei Türen auf der Bordsteinseite, Dachaufbauten, Spiegeln und Liniendisplay. Lack und Zierstreifen lassen sich frei einfärben.
+
+[`solo-bus.glb`](models/buses/solo-bus.glb) (5.237 Dreiecke) · [`solo-bus-max.glb`](models/buses/solo-bus-max.glb) (29.441)
+
+### Gelenkbus, 18 m
+
+![Gelenkbus, 18 m](img/articulated-bus.jpg)
+
+Wie der Solobus, mit Faltenbalg, drei Achsen und drei Türen.
+
+[`articulated-bus.glb`](models/buses/articulated-bus.glb) (7.654 Dreiecke) · [`articulated-bus-max.glb`](models/buses/articulated-bus-max.glb) (42.690)
+
+## Straßenbahn
+
+Dateien: [`models/trains/`](models/trains/), Skript: [`scripts/build_trains.py`](scripts/build_trains.py)
+
+### Straßenbahn, dreiteilig
+
+![Straßenbahn, dreiteilig](img/tram.jpg)
+
+Ein Zug aus zwei Endwagen und einem Mittelwagen mit Stromabnehmer. Niederflur, Doppeltüren auf beiden Seiten, Farben frei wählbar.
+
+### Endwagen
+
+![Endwagen](img/tram-cab.jpg)
+
+Gerundete Fahrerkabine mit großer Frontscheibe, Display, Scheinwerfern, Rücklichtern und Wischer.
+
+[`tram-cab.glb`](models/trains/tram-cab.glb) (1.804 Dreiecke) · [`tram-cab-max.glb`](models/trains/tram-cab-max.glb) (9.028)
+
+### Mittelwagen
+
+![Mittelwagen](img/tram-mid.jpg)
+
+Mit Faltenbälgen an beiden Enden, Klimageräten und Stromabnehmer.
+
+[`tram-mid.glb`](models/trains/tram-mid.glb) (1.820 Dreiecke) · [`tram-mid-max.glb`](models/trains/tram-mid-max.glb) (8.304)
+
+## Züge
+
+Dateien: [`models/trains/`](models/trains/), Skript: [`scripts/build_trains.py`](scripts/build_trains.py)
+
+### Elektrotriebzug
+
+![Elektrotriebzug](img/emu.jpg)
+
+Regional- und Fernzug aus zwei Steuerwagen und Mittelwagen. Mittelwagen lassen sich beliebig oft einfügen, die Farben sind frei wählbar.
+
+### Steuerwagen
+
+![Steuerwagen](img/emu-cab.jpg)
+
+Schräge Nase mit Führerstand, Zugzielanzeige, Kupplung, Drehgestellen und Unterflurkästen.
+
+[`emu-cab.glb`](models/trains/emu-cab.glb) (4.096 Dreiecke) · [`emu-cab-max.glb`](models/trains/emu-cab-max.glb) (26.308)
+
+### Mittelwagen
+
+![Mittelwagen](img/emu-mid.jpg)
+
+Durchgehendes Fensterband, zwei Doppeltüren je Seite und Wagenübergänge.
+
+[`emu-mid.glb`](models/trains/emu-mid.glb) (3.264 Dreiecke) · [`emu-mid-max.glb`](models/trains/emu-mid-max.glb) (24.224)
+
+### Güterzuglok
+
+![Güterzuglok](img/loco.jpg)
+
+Vierachsige Ellok mit zwei Führerständen, Lüftungsgittern, Puffern und zwei Stromabnehmern.
+
+[`loco.glb`](models/trains/loco.glb) (3.956 Dreiecke) · [`loco-max.glb`](models/trains/loco-max.glb) (24.972)
+
+### Containerwagen
+
+![Containerwagen](img/wagon.jpg)
+
+Tragwagen mit 40-Fuß-Container. Der Container ist ein eigenes Teil und lässt sich einzeln einfärben.
+
+[`wagon.glb`](models/trains/wagon.glb) (1.784 Dreiecke) · [`wagon-max.glb`](models/trains/wagon-max.glb) (23.512)
+
+## Autos, Transporter und Lkw
+
+Dateien: [`models/vehicles/`](models/vehicles/), Skript: [`scripts/build_cars.py`](scripts/build_cars.py)
+
+### Limousine
+
+![Limousine](img/sedan.jpg)
+
+Viertürige Limousine mit Stufenheck.
+
+[`sedan.glb`](models/vehicles/sedan.glb) (2.074 Dreiecke) · [`sedan-max.glb`](models/vehicles/sedan-max.glb) (20.060)
+
+### Sportlimousine
+
+![Sportlimousine](img/sedan-sports.jpg)
+
+Flachere und längere Limousine.
+
+[`sedan-sports.glb`](models/vehicles/sedan-sports.glb) (2.118 Dreiecke) · [`sedan-sports-max.glb`](models/vehicles/sedan-sports-max.glb) (20.204)
+
+### Coupé
+
+![Coupé](img/coupe.jpg)
+
+Zweitüriges Coupé mit niedrigem Dach.
+
+[`coupe.glb`](models/vehicles/coupe.glb) (2.072 Dreiecke) · [`coupe-max.glb`](models/vehicles/coupe-max.glb) (19.758)
+
+### Kleinwagen
+
+![Kleinwagen](img/compact.jpg)
+
+Kurzer Fünftürer mit Steilheck.
+
+[`compact.glb`](models/vehicles/compact.glb) (1.992 Dreiecke) · [`compact-max.glb`](models/vehicles/compact-max.glb) (19.700)
+
+### Sportlicher Kompaktwagen
+
+![Sportlicher Kompaktwagen](img/hatchback-sports.jpg)
+
+Kompaktwagen mit Schrägheck und flacher Front.
+
+[`hatchback-sports.glb`](models/vehicles/hatchback-sports.glb) (2.032 Dreiecke) · [`hatchback-sports-max.glb`](models/vehicles/hatchback-sports-max.glb) (19.990)
+
+### Kombi
+
+![Kombi](img/estate.jpg)
+
+Langes Dach und großer Laderaum.
+
+[`estate.glb`](models/vehicles/estate.glb) (2.152 Dreiecke) · [`estate-max.glb`](models/vehicles/estate-max.glb) (21.392)
+
+### SUV
+
+![SUV](img/suv.jpg)
+
+Höherer Aufbau mit mehr Bodenfreiheit.
+
+[`suv.glb`](models/vehicles/suv.glb) (2.116 Dreiecke) · [`suv-max.glb`](models/vehicles/suv-max.glb) (21.458)
+
+### Großer SUV
+
+![Großer SUV](img/suv-luxury.jpg)
+
+Längere und breitere SUV-Variante.
+
+[`suv-luxury.glb`](models/vehicles/suv-luxury.glb) (2.143 Dreiecke) · [`suv-luxury-max.glb`](models/vehicles/suv-luxury-max.glb) (21.496)
+
+### Van für Familien
+
+![Van für Familien](img/mpv.jpg)
+
+Hoher Fünftürer mit kurzer Motorhaube.
+
+[`mpv.glb`](models/vehicles/mpv.glb) (2.254 Dreiecke) · [`mpv-max.glb`](models/vehicles/mpv-max.glb) (20.644)
+
+### Transporter
+
+![Transporter](img/van.jpg)
+
+Geschlossener Kastenwagen.
+
+[`van.glb`](models/vehicles/van.glb) (2.072 Dreiecke) · [`van-max.glb`](models/vehicles/van-max.glb) (19.902)
+
+### Lieferwagen
+
+![Lieferwagen](img/delivery.jpg)
+
+Langer Kastenwagen für die Zustellung.
+
+[`delivery.glb`](models/vehicles/delivery.glb) (2.080 Dreiecke) · [`delivery-max.glb`](models/vehicles/delivery-max.glb) (19.356)
+
+### Taxi
+
+![Taxi](img/taxi.jpg)
+
+Limousine mit Dachschild.
+
+[`taxi.glb`](models/vehicles/taxi.glb) (2.098 Dreiecke) · [`taxi-max.glb`](models/vehicles/taxi-max.glb) (20.436)
+
+### Polizeiwagen
+
+![Polizeiwagen](img/police.jpg)
+
+Streifenwagen mit Lichtbalken, ohne Wappen oder Schriftzüge.
+
+[`police.glb`](models/vehicles/police.glb) (2.348 Dreiecke) · [`police-max.glb`](models/vehicles/police-max.glb) (22.376)
+
+### Rettungswagen
+
+![Rettungswagen](img/ambulance.jpg)
+
+Hoher Kastenwagen mit Streifen und Blaulicht.
+
+[`ambulance.glb`](models/vehicles/ambulance.glb) (2.468 Dreiecke) · [`ambulance-max.glb`](models/vehicles/ambulance-max.glb) (21.008)
+
+### Lkw
+
+![Lkw](img/truck.jpg)
+
+Verteiler-Lkw mit Fahrerhaus und Kofferaufbau.
+
+[`truck.glb`](models/vehicles/truck.glb) (2.080 Dreiecke) · [`truck-max.glb`](models/vehicles/truck-max.glb) (19.356)
+
+### Müllwagen
+
+![Müllwagen](img/garbage-truck.jpg)
+
+Drei Achsen, Presscontainer und Schüttung am Heck, in Orange.
+
+[`garbage-truck.glb`](models/vehicles/garbage-truck.glb) (3.032 Dreiecke) · [`garbage-truck-max.glb`](models/vehicles/garbage-truck-max.glb) (21.628)
+
+## Brunnen
+
+Dateien: [`models/fountains/`](models/fountains/), Skript: [`scripts/build_fountains.py`](scripts/build_fountains.py)
+
+### Karlsbrunnen, Aachen
+
+![Karlsbrunnen, Aachen](img/karlsbrunnen.jpg)
+
+Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische.
+
+[`karlsbrunnen.glb`](models/fountains/karlsbrunnen.glb) (7.674 Dreiecke) · [`karlsbrunnen-max.glb`](models/fountains/karlsbrunnen-max.glb) (93.228)
+
+### Tritonenbrunnen, Düsseldorf
+
+![Tritonenbrunnen, Düsseldorf](img/tritonenbrunnen.jpg)
+
+Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln.
+
+[`tritonenbrunnen.glb`](models/fountains/tritonenbrunnen.glb) (8.416 Dreiecke) · [`tritonenbrunnen-max.glb`](models/fountains/tritonenbrunnen-max.glb) (97.646)
+
+## Selbst erzeugen
+
+Benötigt Blender 5.3. Die Skripte schreiben nach `models/`.
+
+```bash
+blender -b --factory-startup -P scripts/build_bus.py
+blender -b --factory-startup -P scripts/build_cars.py
+blender -b --factory-startup -P scripts/build_trains.py
+blender -b --factory-startup -P scripts/build_fountains.py
+blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu
+```
+
+## Lizenz
+
+- **Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von [3dcity.live](https://3dcity.live), CC BY 4.0“*.
+- **Skripte** (`scripts/`): [MIT](scripts/LICENSE).
