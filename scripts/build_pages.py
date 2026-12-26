@@ -10,6 +10,7 @@ import subprocess
 
 BASE = "https://mvb78.github.io/3dcity-assets/"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"   # the pedal boats
 AUTHOR = "Michael van Bonn"
 CREDIT = "Michael van Bonn, 3dcity.live, CC BY 4.0"
 
@@ -69,7 +70,8 @@ for item in flat:
     files = {field: [BASE + f for f in ([item[field]] if isinstance(item[field], str) else dict.fromkeys(item[field]))]
              for field in ("slim", "fine")}
     models.append({"id": item["id"], "name": item["name"], "category": item["category"], "description": item["text"],
-                   "page": f"{BASE}#{item['id']}", "image": BASE + item["image"], "glb": files["slim"], "glb_fine": files["fine"]})
+                   "page": f"{BASE}#{item['id']}", "image": BASE + item["image"], "glb": files["slim"], "glb_fine": files["fine"],
+                   "license": CC0 if item["id"].endswith("-boat") else LICENSE})
 
 person = {"@type": "Person", "name": AUTHOR, "url": "https://3dcity.live"}
 graph = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": BASE, "url": BASE, "inLanguage": "de",
@@ -78,7 +80,7 @@ graph = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": BAS
          "mainEntity": {"@type": "ItemList", "numberOfItems": len(models), "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "item": {
                  "@type": "3DModel", "@id": m["page"], "url": m["page"], "name": m["name"], "description": m["description"],
-                 "genre": m["category"], "image": m["image"], "license": LICENSE, "creator": person, "creditText": CREDIT,
+                 "genre": m["category"], "image": m["image"], "license": m["license"], "creator": person, "creditText": CREDIT,
                  "isAccessibleForFree": True,
                  "encoding": [{"@type": "MediaObject", "contentUrl": u, "encodingFormat": "model/gltf-binary"}
                               for u in m["glb"] + m["glb_fine"]]}}
@@ -97,7 +99,7 @@ write("models.json", json.dumps({"title": "Freie 3D-Modelle von 3dcity.live", "l
 
 llms = [f"# Freie 3D-Modelle von 3dcity.live (free 3D models)", "",
         f"> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams and fountains by {AUTHOR}. "
-        "Free to use, also commercially, under CC BY 4.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.", "",
+        "Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.", "",
         f"Attribution: \"3D models by {AUTHOR}, 3dcity.live (https://3dcity.live), CC BY 4.0\"", "",
         "Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains face +Z. No textures, no UVs; "
         "recolour by material name (for example `paint`). Each model has a slim and a fine (`-max`) file.", "",

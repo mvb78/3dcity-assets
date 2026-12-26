@@ -8,7 +8,7 @@
 Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
 Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Michael van Bonn und [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
-*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams and fountains. Models CC BY 4.0, scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
+*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, fountains and pedal boats. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
 
 Für Programme und KI-Assistenten: [`llms.txt`](llms.txt) und [`models.json`](models.json).
 
@@ -292,6 +292,42 @@ Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fi
 
 [`tritonenbrunnen.glb`](models/fountains/tritonenbrunnen.glb) (8.416 Dreiecke) · [`tritonenbrunnen-max.glb`](models/fountains/tritonenbrunnen-max.glb) (97.646)
 
+## Boote
+
+Dateien: [`models/boats/`](models/boats/), Skript: [`scripts/build_pedal_boats.py`](scripts/build_pedal_boats.py). Modelle und Bilder der Boote stehen unter [CC0 1.0](models/boats/LICENSE).
+
+### Schwanentretboot
+
+![Schwanentretboot](img/swan-boat.jpg)
+
+Geformte Fiberglas-Schale mit dunkler Scheuerleiste, versenktem Cockpit, zwei Sitzen und dickem S-Hals mit schwarzer Gesichtsmaske. CC0 1.0.
+
+[`swan-boat.glb`](models/boats/swan-boat.glb) (4.632 Dreiecke) · [`swan-boat-max.glb`](models/boats/swan-boat-max.glb) (39.716)
+
+### Drachentretboot
+
+![Drachentretboot](img/dragon-boat.jpg)
+
+Langer Hals mit offenem Maul und Hörnern, Rückenzacken und kleine Flügel am Heck. CC0 1.0.
+
+[`dragon-boat.glb`](models/boats/dragon-boat.glb) (5.636 Dreiecke) · [`dragon-boat-max.glb`](models/boats/dragon-boat-max.glb) (42.832)
+
+### Klassisches Tretboot
+
+![Klassisches Tretboot](img/classic-boat.jpg)
+
+Weißer Rumpf, gelbe Schale mit zwei hohen Sitzen und blauer Haube über dem Schaufelrad. CC0 1.0.
+
+[`classic-boat.glb`](models/boats/classic-boat.glb) (3.152 Dreiecke) · [`classic-boat-max.glb`](models/boats/classic-boat-max.glb) (26.946)
+
+### Sportboot-Tretboot
+
+![Sportboot-Tretboot](img/runabout-boat.jpg)
+
+Motorboot-Form mit spitzem Bug, rotem Rumpf, Lenkrad, Haltebügel, zwei Vordersitzen und Rückbank. CC0 1.0.
+
+[`runabout-boat.glb`](models/boats/runabout-boat.glb) (3.542 Dreiecke) · [`runabout-boat-max.glb`](models/boats/runabout-boat-max.glb) (28.738)
+
 ## Selbst erzeugen
 
 Benötigt Blender 5.3. Die Skripte schreiben nach `models/`.
@@ -301,12 +337,14 @@ blender -b --factory-startup -P scripts/build_bus.py
 blender -b --factory-startup -P scripts/build_cars.py
 blender -b --factory-startup -P scripts/build_trains.py
 blender -b --factory-startup -P scripts/build_fountains.py
+blender -b --factory-startup -P scripts/build_pedal_boats.py
 blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu deck
 python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README
 ```
 
 ## Lizenz
 
-- **Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von Michael van Bonn, [3dcity.live](https://3dcity.live), CC BY 4.0“*.
+- **Tretboote** (`models/boats/`, `img/*-boat.jpg`): [CC0 1.0](models/boats/LICENSE), ohne Namensnennung frei.
+- **Alle anderen Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von Michael van Bonn, [3dcity.live](https://3dcity.live), CC BY 4.0“*.
 - **Skripte** (`scripts/`): [MIT](scripts/LICENSE).
 - **3D-Anzeige der Galerie** (`vendor/`): three.js, [MIT](vendor/LICENSE).

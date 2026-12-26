@@ -1,6 +1,6 @@
 # Freie 3D-Modelle von 3dcity.live (free 3D models)
 
-> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams and fountains by Michael van Bonn. Free to use, also commercially, under CC BY 4.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.
+> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams and fountains by Michael van Bonn. Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.
 
 Attribution: "3D models by Michael van Bonn, 3dcity.live (https://3dcity.live), CC BY 4.0"
 
@@ -58,3 +58,10 @@ Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains fa
 
 - Karlsbrunnen, Aachen: Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische. Files: [karlsbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen.glb), [karlsbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb)
 - Tritonenbrunnen, Düsseldorf: Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln. Files: [tritonenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen.glb), [tritonenbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb)
+
+## Boote
+
+- Schwanentretboot: Geformte Fiberglas-Schale mit dunkler Scheuerleiste, versenktem Cockpit, zwei Sitzen und dickem S-Hals mit schwarzer Gesichtsmaske. CC0 1.0. Files: [swan-boat.glb](https://mvb78.github.io/3dcity-assets/models/boats/swan-boat.glb), [swan-boat-max.glb](https://mvb78.github.io/3dcity-assets/models/boats/swan-boat-max.glb)
+- Drachentretboot: Langer Hals mit offenem Maul und Hörnern, Rückenzacken und kleine Flügel am Heck. CC0 1.0. Files: [dragon-boat.glb](https://mvb78.github.io/3dcity-assets/models/boats/dragon-boat.glb), [dragon-boat-max.glb](https://mvb78.github.io/3dcity-assets/models/boats/dragon-boat-max.glb)
+- Klassisches Tretboot: Weißer Rumpf, gelbe Schale mit zwei hohen Sitzen und blauer Haube über dem Schaufelrad. CC0 1.0. Files: [classic-boat.glb](https://mvb78.github.io/3dcity-assets/models/boats/classic-boat.glb), [classic-boat-max.glb](https://mvb78.github.io/3dcity-assets/models/boats/classic-boat-max.glb)
+- Sportboot-Tretboot: Motorboot-Form mit spitzem Bug, rotem Rumpf, Lenkrad, Haltebügel, zwei Vordersitzen und Rückbank. CC0 1.0. Files: [runabout-boat.glb](https://mvb78.github.io/3dcity-assets/models/boats/runabout-boat.glb), [runabout-boat-max.glb](https://mvb78.github.io/3dcity-assets/models/boats/runabout-boat-max.glb)

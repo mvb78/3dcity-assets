@@ -18,7 +18,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/buses/solo-bus-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "articulated-bus",
@@ -32,7 +33,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/buses/articulated-bus-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "tram",
@@ -48,7 +50,8 @@
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb",
     "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "tram-cab",
@@ -62,7 +65,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/tram-cab-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "tram-mid",
@@ -76,7 +80,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/tram-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "emu",
@@ -92,7 +97,8 @@
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb",
     "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "emu-cab",
@@ -106,7 +112,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/emu-cab-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "emu-mid",
@@ -120,7 +127,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/emu-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "deck",
@@ -136,7 +144,8 @@
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab-max.glb",
     "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "deck-cab",
@@ -150,7 +159,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/deck-cab-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "deck-mid",
@@ -164,7 +174,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/deck-mid-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "loco",
@@ -178,7 +189,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/loco-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "wagon",
@@ -192,7 +204,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/wagon-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "tank",
@@ -206,7 +219,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/trains/tank-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "sedan",
@@ -220,7 +234,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "sedan-sports",
@@ -234,7 +249,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/sedan-sports-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "coupe",
@@ -248,7 +264,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/coupe-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "compact",
@@ -262,7 +279,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/compact-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "hatchback-sports",
@@ -276,7 +294,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/hatchback-sports-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "estate",
@@ -290,7 +309,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/estate-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "suv",
@@ -304,7 +324,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/suv-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "suv-luxury",
@@ -318,7 +339,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/suv-luxury-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "mpv",
@@ -332,7 +354,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/mpv-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "van",
@@ -346,7 +369,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/van-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "delivery",
@@ -360,7 +384,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/delivery-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "taxi",
@@ -374,7 +399,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/taxi-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "police",
@@ -388,7 +414,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/police-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "ambulance",
@@ -402,7 +429,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "truck",
@@ -416,7 +444,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/truck-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "garbage-truck",
@@ -430,7 +459,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "karlsbrunnen",
@@ -444,7 +474,8 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
    "id": "tritonenbrunnen",
@@ -458,7 +489,68 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb"
-   ]
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "swan-boat",
+   "name": "Schwanentretboot",
+   "category": "Boote",
+   "description": "Geformte Fiberglas-Schale mit dunkler Scheuerleiste, versenktem Cockpit, zwei Sitzen und dickem S-Hals mit schwarzer Gesichtsmaske. CC0 1.0.",
+   "page": "https://mvb78.github.io/3dcity-assets/#swan-boat",
+   "image": "https://mvb78.github.io/3dcity-assets/img/swan-boat.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/swan-boat.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/swan-boat-max.glb"
+   ],
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "dragon-boat",
+   "name": "Drachentretboot",
+   "category": "Boote",
+   "description": "Langer Hals mit offenem Maul und Hörnern, Rückenzacken und kleine Flügel am Heck. CC0 1.0.",
+   "page": "https://mvb78.github.io/3dcity-assets/#dragon-boat",
+   "image": "https://mvb78.github.io/3dcity-assets/img/dragon-boat.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/dragon-boat.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/dragon-boat-max.glb"
+   ],
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "classic-boat",
+   "name": "Klassisches Tretboot",
+   "category": "Boote",
+   "description": "Weißer Rumpf, gelbe Schale mit zwei hohen Sitzen und blauer Haube über dem Schaufelrad. CC0 1.0.",
+   "page": "https://mvb78.github.io/3dcity-assets/#classic-boat",
+   "image": "https://mvb78.github.io/3dcity-assets/img/classic-boat.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/classic-boat.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/classic-boat-max.glb"
+   ],
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "runabout-boat",
+   "name": "Sportboot-Tretboot",
+   "category": "Boote",
+   "description": "Motorboot-Form mit spitzem Bug, rotem Rumpf, Lenkrad, Haltebügel, zwei Vordersitzen und Rückbank. CC0 1.0.",
+   "page": "https://mvb78.github.io/3dcity-assets/#runabout-boat",
+   "image": "https://mvb78.github.io/3dcity-assets/img/runabout-boat.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/runabout-boat.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/runabout-boat-max.glb"
+   ],
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
  ]
 }
