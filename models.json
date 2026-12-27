@@ -551,6 +551,21 @@
     "https://mvb78.github.io/3dcity-assets/models/boats/runabout-boat-max.glb"
    ],
    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "id": "sloep-boat",
+   "name": "Elektro-Sloep",
+   "category": "Boote",
+   "description": "Offenes Grachtenboot mit dunklem Rumpf, Tau-Stoßleiste, Sitzbänken an den Seiten, Tisch, Ruderpinne und Elektro-Außenborder. CC0 1.0.",
+   "page": "https://mvb78.github.io/3dcity-assets/#sloep-boat",
+   "image": "https://mvb78.github.io/3dcity-assets/img/sloep-boat.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/sloep-boat.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/boats/sloep-boat-max.glb"
+   ],
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
  ]
 }

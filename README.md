@@ -302,7 +302,7 @@ Dateien: [`models/boats/`](models/boats/), Skript: [`scripts/build_pedal_boats.p
 
 Geformte Fiberglas-Schale mit dunkler Scheuerleiste, versenktem Cockpit, zwei Sitzen und dickem S-Hals mit schwarzer Gesichtsmaske. CC0 1.0.
 
-[`swan-boat.glb`](models/boats/swan-boat.glb) (4.632 Dreiecke) · [`swan-boat-max.glb`](models/boats/swan-boat-max.glb) (39.716)
+[`swan-boat.glb`](models/boats/swan-boat.glb) (4.752 Dreiecke) · [`swan-boat-max.glb`](models/boats/swan-boat-max.glb) (39.932)
 
 ### Drachentretboot
 
@@ -310,7 +310,7 @@ Geformte Fiberglas-Schale mit dunkler Scheuerleiste, versenktem Cockpit, zwei Si
 
 Langer Hals mit offenem Maul und Hörnern, Rückenzacken und kleine Flügel am Heck. CC0 1.0.
 
-[`dragon-boat.glb`](models/boats/dragon-boat.glb) (5.636 Dreiecke) · [`dragon-boat-max.glb`](models/boats/dragon-boat-max.glb) (42.832)
+[`dragon-boat.glb`](models/boats/dragon-boat.glb) (5.756 Dreiecke) · [`dragon-boat-max.glb`](models/boats/dragon-boat-max.glb) (43.048)
 
 ### Klassisches Tretboot
 
@@ -318,7 +318,7 @@ Langer Hals mit offenem Maul und Hörnern, Rückenzacken und kleine Flügel am H
 
 Weißer Rumpf, gelbe Schale mit zwei hohen Sitzen und blauer Haube über dem Schaufelrad. CC0 1.0.
 
-[`classic-boat.glb`](models/boats/classic-boat.glb) (3.152 Dreiecke) · [`classic-boat-max.glb`](models/boats/classic-boat-max.glb) (26.946)
+[`classic-boat.glb`](models/boats/classic-boat.glb) (3.332 Dreiecke) · [`classic-boat-max.glb`](models/boats/classic-boat-max.glb) (27.270)
 
 ### Sportboot-Tretboot
 
@@ -326,7 +326,15 @@ Weißer Rumpf, gelbe Schale mit zwei hohen Sitzen und blauer Haube über dem Sch
 
 Motorboot-Form mit spitzem Bug, rotem Rumpf, Lenkrad, Haltebügel, zwei Vordersitzen und Rückbank. CC0 1.0.
 
-[`runabout-boat.glb`](models/boats/runabout-boat.glb) (3.542 Dreiecke) · [`runabout-boat-max.glb`](models/boats/runabout-boat-max.glb) (28.738)
+[`runabout-boat.glb`](models/boats/runabout-boat.glb) (3.722 Dreiecke) · [`runabout-boat-max.glb`](models/boats/runabout-boat-max.glb) (29.062)
+
+### Elektro-Sloep
+
+![Elektro-Sloep](img/sloep-boat.jpg)
+
+Offenes Grachtenboot mit dunklem Rumpf, Tau-Stoßleiste, Sitzbänken an den Seiten, Tisch, Ruderpinne und Elektro-Außenborder. CC0 1.0.
+
+[`sloep-boat.glb`](models/boats/sloep-boat.glb) (3.070 Dreiecke) · [`sloep-boat-max.glb`](models/boats/sloep-boat-max.glb) (26.466)
 
 ## Selbst erzeugen
 
@@ -344,7 +352,7 @@ python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README
 
 ## Lizenz
 
-- **Tretboote** (`models/boats/`, `img/*-boat.jpg`): [CC0 1.0](models/boats/LICENSE), ohne Namensnennung frei.
+- **Boote** (`models/boats/`, `img/*-boat.jpg`): [CC0 1.0](models/boats/LICENSE), ohne Namensnennung frei.
 - **Alle anderen Modelle und Bilder** (`models/`, `img/`): [CC BY 4.0](LICENSE). Namensnennung zum Beispiel so: *„3D-Modelle von Michael van Bonn, [3dcity.live](https://3dcity.live), CC BY 4.0“*.
 - **Skripte** (`scripts/`): [MIT](scripts/LICENSE).
 - **3D-Anzeige der Galerie** (`vendor/`): three.js, [MIT](vendor/LICENSE).

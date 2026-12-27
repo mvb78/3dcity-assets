@@ -36,10 +36,11 @@ COL.update({  # linear base colour, roughness, metallic: sun-faded gelcoat, not 
     "black": ((0.012, 0.012, 0.013), 0.55, 0.0), "rail": ((0.022, 0.022, 0.025), 0.7, 0.0),
     "metal": ((0.42, 0.43, 0.44), 0.35, 0.9), "seat": ((0.20, 0.21, 0.22), 0.9, 0.0),
     "mouth": ((0.24, 0.012, 0.016), 0.55, 0.0),
+    "navy": ((0.012, 0.030, 0.075), 0.4, 0.0), "teak": ((0.23, 0.11, 0.040), 0.7, 0.0), "hemp": ((0.36, 0.27, 0.14), 0.95, 0.0),
 })
-ROLE = {m: "hull" for m in ("white", "bottom", "green", "red", "cream")}
+ROLE = {m: "hull" for m in ("white", "bottom", "green", "red", "cream", "navy")}
 ROLE.update({m: "accent" for m in ("lime", "blue", "yellow", "orange", "gold", "mouth")})
-ROLE.update({m: "trim" for m in ("black", "rail", "metal", "seat")})
+ROLE.update({m: "trim" for m in ("black", "rail", "metal", "seat", "teak", "hemp")})
 
 
 def smoothstep(a, b, x):
@@ -436,6 +437,29 @@ class PedalBoat(Kit):
         self.pedals(0.10, (-0.34, -0.18, 0.18, 0.34), 0.35)
         self.box("metal", (0.10, 0.03, 0.30), (-1.53, 0, 0.20), bevel=0.008)             # rudder
 
+    # ---------------------------------------------------------------- electric sloop
+    def sloep(self):
+        """An open electric sloop as rented on Dutch canals: dark hull, rope fender, side benches, tiller."""
+        def deck(x, y, z):
+            d = rounded_box(x, y, -0.22, 0, 1.72, 0.74, 0.55)
+            well = smoothstep(0.03, -0.03, d)
+            return z + well * (0.30 - z)
+
+        self.moulding(-2.30, 2.30, 0.95, 0.52, 0.06, lambda x, y, z: "teak" if z < 0.34 else "cream", "navy", 1.8, 3.2,
+                      deck, edge=14, rail="hemp", rail_r=0.055)
+        for q in (-1, 1):                                                               # side benches and their backs
+            self.box("teak", (2.20, 0.30, 0.07), (-0.20, q * 0.56, 0.50), bevel=0.015)
+            self.box("cream", (2.20, 0.06, 0.24), (-0.20, q * 0.70, 0.62), bevel=0.02)
+        self.box("teak", (0.34, 1.16, 0.07), (-1.66, 0, 0.50), bevel=0.015)                # helm bench
+        self.box("teak", (0.55, 0.42, 0.05), (0.25, 0, 0.62), bevel=0.012)                 # table
+        self.rod("metal", (0.25, 0, 0.30), (0.25, 0, 0.60), 0.03)
+        # the tiller, with its wooden grip
+        self.rod("metal", (-2.14, 0, 0.56), (-1.80, 0, 0.80), 0.020, tag="@tiller")
+        self.rod("teak", (-1.80, 0, 0.80), (-1.60, 0, 0.86), 0.028, tag="@tiller")
+        self.box("black", (0.22, 0.20, 0.26), (-2.20, 0, 0.60), bevel=0.05)               # electric outboard
+        self.box("metal", (0.10, 0.03, 0.34), (-2.33, 0, 0.14), bevel=0.008)              # rudder
+
+
 
 def weather(objs):
     """Vertex colours: soft shadow in wells and under mouldings (ray-cast occlusion), a grubby
@@ -477,11 +501,11 @@ def weather(objs):
             nt.links.new(mix.outputs["Result"], bsdf.inputs["Base Color"])
 
 
-BOATS = (("swan-boat", PedalBoat.swan), ("dragon-boat", PedalBoat.dragon),
+BOATS = (("sloep-boat", PedalBoat.sloep), ("swan-boat", PedalBoat.swan), ("dragon-boat", PedalBoat.dragon),
          ("classic-boat", PedalBoat.classic), ("runabout-boat", PedalBoat.runabout))
 
 
-CLEATS = {"swan-boat": ((-1.08, 0.48), (-1.08, -0.48)), "dragon-boat": ((-1.08, 0.48), (-1.08, -0.48)),
+CLEATS = {"sloep-boat": ((2.02, 0.0), (-2.08, 0.55), (-2.08, -0.55)), "swan-boat": ((-1.08, 0.48), (-1.08, -0.48)), "dragon-boat": ((-1.08, 0.48), (-1.08, -0.48)),
           "classic-boat": ((1.14, 0.0), (-1.10, 0.52), (-1.10, -0.52)),
           "runabout-boat": ((1.30, 0.0), (-1.30, 0.46), (-1.30, -0.46))}
 
