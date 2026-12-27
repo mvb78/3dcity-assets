@@ -15,6 +15,8 @@ import os
 import sys
 
 import bmesh
+from mathutils import noise
+from mathutils.bvhtree import BVHTree
 import bpy
 from mathutils import Matrix, Vector
 
@@ -25,15 +27,15 @@ ARGS = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = ARGS[0] if ARGS else os.path.join(HERE, "../models/boats")
 
-COL.update({  # linear base colour, roughness, metallic
-    "white": ((0.80, 0.80, 0.78), 0.22, 0.0), "bottom": ((0.50, 0.49, 0.44), 0.5, 0.0),
-    "green": ((0.035, 0.27, 0.08), 0.25, 0.0), "lime": ((0.30, 0.48, 0.05), 0.3, 0.0),
-    "red": ((0.42, 0.012, 0.018), 0.22, 0.0), "cream": ((0.80, 0.72, 0.50), 0.3, 0.0),
-    "blue": ((0.035, 0.19, 0.48), 0.25, 0.0), "yellow": ((0.86, 0.55, 0.07), 0.28, 0.0),
-    "orange": ((0.78, 0.13, 0.015), 0.3, 0.0), "gold": ((0.80, 0.45, 0.03), 0.35, 0.0),
-    "black": ((0.008, 0.008, 0.010), 0.25, 0.0), "rail": ((0.018, 0.018, 0.022), 0.4, 0.0),
-    "metal": ((0.55, 0.56, 0.58), 0.25, 0.9), "seat": ((0.78, 0.76, 0.70), 0.55, 0.0),
-    "mouth": ((0.30, 0.01, 0.015), 0.4, 0.0),
+COL.update({  # linear base colour, roughness, metallic: sun-faded gelcoat, not toy gloss
+    "white": ((0.66, 0.66, 0.62), 0.42, 0.0), "bottom": ((0.34, 0.33, 0.29), 0.65, 0.0),
+    "green": ((0.040, 0.20, 0.08), 0.45, 0.0), "lime": ((0.24, 0.36, 0.07), 0.5, 0.0),
+    "red": ((0.29, 0.022, 0.022), 0.42, 0.0), "cream": ((0.62, 0.55, 0.39), 0.48, 0.0),
+    "blue": ((0.040, 0.125, 0.29), 0.45, 0.0), "yellow": ((0.66, 0.43, 0.075), 0.48, 0.0),
+    "orange": ((0.62, 0.13, 0.025), 0.45, 0.0), "gold": ((0.58, 0.34, 0.05), 0.5, 0.0),
+    "black": ((0.012, 0.012, 0.013), 0.55, 0.0), "rail": ((0.022, 0.022, 0.025), 0.7, 0.0),
+    "metal": ((0.42, 0.43, 0.44), 0.35, 0.9), "seat": ((0.20, 0.21, 0.22), 0.9, 0.0),
+    "mouth": ((0.24, 0.012, 0.016), 0.55, 0.0),
 })
 ROLE = {m: "hull" for m in ("white", "bottom", "green", "red", "cream")}
 ROLE.update({m: "accent" for m in ("lime", "blue", "yellow", "orange", "gold", "mouth")})
@@ -241,9 +243,9 @@ class PedalBoat(Kit):
         n = 20 if self.hi else 10
         pts = [c + side * (r * math.cos(2 * math.pi * i / n)) + up * (r * math.sin(2 * math.pi * i / n)) for i in range(n)]
         for i in range(n):
-            self.rod("black", pts[i], pts[(i + 1) % n], 0.018, n=8 if self.hi else 4)
+            self.rod("black", pts[i], pts[(i + 1) % n], 0.018, n=8 if self.hi else 4, tag="@helm")
         for i in (0, n // 2, 3 * n // 4):
-            self.rod("black", c, pts[i], 0.010, n=6 if self.hi else 4)
+            self.rod("black", c, pts[i], 0.010, n=6 if self.hi else 4, tag="@helm")
         self.rod("metal", c, c + Vector((0.2, 0, -0.14)), 0.018)
 
     def pedals(self, x, ys, z):
@@ -252,13 +254,25 @@ class PedalBoat(Kit):
             self.box("black", (0.035, 0.11, 0.09), (x, y, z + 0.14), bevel=0.01, rot=("Y", -0.3))
 
     def tiller(self, x, y, z):
-        self.rod("metal", (x, y, z), (x - 0.04, y, z + 0.30), 0.012)
-        self.ball("black", (x - 0.04, y, z + 0.32), 0.028)
+        self.rod("metal", (x, y, z), (x - 0.04, y, z + 0.30), 0.012, tag="@tiller")
+        self.ball("black", (x - 0.04, y, z + 0.32), 0.028, tag="@tiller")
 
     def stern_well(self, x0, z):
         """The paddle wheel tunnel in the stern, seen between the two ends of the hull."""
         self.box("black", (0.06, 0.34, 0.24), (x0 + 0.075, 0, z), bevel=0.02)
         self.box("metal", (0.05, 0.02, 0.16), (x0 + 0.03, 0, z + 0.02))
+
+    def cleats(self, at):
+        """Mooring cleats, set down onto whatever lies below each (x, y)."""
+        parts = [o for o in self.objs]
+        for x, y in at:
+            hits = [o.ray_cast((x, y, 3.0), (0, 0, -1)) for o in parts]
+            z = max((h[1].z for h in hits if h[0]), default=None)
+            if z is None:
+                continue
+            for dx in (-0.03, 0.03):
+                self.rod("metal", (x + dx, y, z - 0.01), (x + dx, y, z + 0.035), 0.009)
+            self.rod("metal", (x - 0.075, y, z + 0.04), (x + 0.075, y, z + 0.04), 0.011)
 
     # ---------------------------------------------------------------- swan and dragon moulding
     @staticmethod
@@ -423,8 +437,53 @@ class PedalBoat(Kit):
         self.box("metal", (0.10, 0.03, 0.30), (-1.53, 0, 0.20), bevel=0.008)             # rudder
 
 
+def weather(objs):
+    """Vertex colours: soft shadow in wells and under mouldings (ray-cast occlusion), a grubby
+    waterline and a slight unevenness of the gelcoat. Costs nothing to draw, in every gfx tier."""
+    verts, polys = [], []
+    for o in objs:
+        base = len(verts)
+        verts += [o.matrix_world @ v.co for v in o.data.vertices]
+        polys += [[base + i for i in p.vertices] for p in o.data.polygons]
+    tree = BVHTree.FromPolygons(verts, polys)
+    # an even fan over the hemisphere, cosine weighted
+    fan = []
+    for i in range(32):
+        r, a = math.sqrt((i + 0.5) / 32), i * 2.39996
+        fan.append(Vector((r * math.cos(a), r * math.sin(a), math.sqrt(1 - r * r))))
+    for o in objs:
+        me = o.data
+        col = me.color_attributes.new("Col", "FLOAT_COLOR", "POINT")
+        rot = o.matrix_world.to_3x3()
+        for i, v in enumerate(me.vertices):
+            p, nrm = o.matrix_world @ v.co, (rot @ me.vertex_normals[i].vector).normalized()
+            q = Vector((0, 0, 1)).rotation_difference(nrm)
+            hit = sum(tree.ray_cast(p + nrm * 0.006, q @ d, 0.55)[0] is not None for d in fan) / len(fan)
+            k = (1 - 0.6 * hit ** 1.3) * (1 + 0.07 * noise.noise(p * 5.0))
+            wet = smoothstep(0.31, 0.19, p.z)
+            col.data[i].color = (k * (1 - 0.42 * wet), k * (1 - 0.43 * wet), k * (1 - 0.56 * wet), 1.0)
+        for slot, m in enumerate(me.materials):
+            m = m.copy()
+            me.materials[slot] = m
+            nt = m.node_tree
+            bsdf = nt.nodes["Principled BSDF"]
+            attr = nt.nodes.new("ShaderNodeVertexColor")
+            attr.layer_name = "Col"
+            mix = nt.nodes.new("ShaderNodeMix")
+            mix.data_type, mix.blend_type = "RGBA", "MULTIPLY"
+            mix.inputs["Factor"].default_value = 1.0
+            mix.inputs["B"].default_value = bsdf.inputs["Base Color"].default_value
+            nt.links.new(attr.outputs["Color"], mix.inputs["A"])
+            nt.links.new(mix.outputs["Result"], bsdf.inputs["Base Color"])
+
+
 BOATS = (("swan-boat", PedalBoat.swan), ("dragon-boat", PedalBoat.dragon),
          ("classic-boat", PedalBoat.classic), ("runabout-boat", PedalBoat.runabout))
+
+
+CLEATS = {"swan-boat": ((-1.08, 0.48), (-1.08, -0.48)), "dragon-boat": ((-1.08, 0.48), (-1.08, -0.48)),
+          "classic-boat": ((1.14, 0.0), (-1.10, 0.52), (-1.10, -0.52)),
+          "runabout-boat": ((1.30, 0.0), (-1.30, 0.46), (-1.30, -0.46))}
 
 
 def main():
@@ -434,7 +493,8 @@ def main():
             bpy.ops.wm.read_factory_settings(use_empty=True)
             k = PedalBoat(hi)
             fn(k)
-            k.finish(os.path.join(OUT, name + ("-max" if hi else "") + ".glb"))
+            k.cleats(CLEATS[name])
+            k.finish(os.path.join(OUT, name + ("-max" if hi else "") + ".glb"), before=weather)
 
 
 main()
