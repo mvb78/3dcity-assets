@@ -21,7 +21,7 @@ PAINT = {"compact": (0.02, 0.16, 0.30), "coupe": (0.45, 0.015, 0.02), "estate": 
 
 
 def path(name):
-    for d in ("buses", "vehicles", "trains", "fountains", "boats", "buildings"):
+    for d in ("buses", "vehicles", "trains", "fountains", "boats", "buildings", "playground"):
         p = os.path.join(MODELS, d, f"{name}-max.glb")
         if os.path.exists(p):
             return p

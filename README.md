@@ -1,4 +1,4 @@
-# 3D-Modelle: Busse, Autos, Züge, Trams, Brunnen und der Kölner Dom
+# 3D-Modelle: Busse, Autos, Züge, Trams, Spielgeräte, Brunnen und der Kölner Dom
 
 > ### 🏙️ Diese Modelle fahren und stehen in den 3D-Stadtwelten von **[3dcity.live](https://3dcity.live)**
 > Schau sie dir dort in Bewegung an: **https://3dcity.live**
@@ -8,7 +8,7 @@
 Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
 Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Michael van Bonn und [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
-*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, fountains, pedal boats and Cologne Cathedral. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
+*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, playground equipment, fountains, pedal boats and Cologne Cathedral. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
 
 Für Programme und KI-Assistenten: [`llms.txt`](llms.txt) und [`models.json`](models.json).
 
@@ -272,6 +272,106 @@ Drei Achsen, Presscontainer und Schüttung am Heck, in Orange.
 
 [`garbage-truck.glb`](models/vehicles/garbage-truck.glb) (3.032 Dreiecke) · [`garbage-truck-max.glb`](models/vehicles/garbage-truck-max.glb) (21.628)
 
+## Spielplatz
+
+Dateien: [`models/playground/`](models/playground/), Skript: [`scripts/build_playground.py`](scripts/build_playground.py). Die Farben liegen als Vertexfarben im Modell, die Vorderseite zeigt nach +Z.
+
+### Spielturm mit Rutsche
+
+![Spielturm mit Rutsche](img/playground-slide.jpg)
+
+Holzturm mit Satteldach, Sprossenleiter und gebogener Rutsche.
+
+[`playground-slide.glb`](models/playground/playground-slide.glb) (604 Dreiecke) · [`playground-slide-max.glb`](models/playground/playground-slide-max.glb) (1.224)
+
+### Doppelschaukel
+
+![Doppelschaukel](img/playground-swing.jpg)
+
+Zwei Bretter an Ketten in einem Holzgestell.
+
+[`playground-swing.glb`](models/playground/playground-swing.glb) (384 Dreiecke) · [`playground-swing-max.glb`](models/playground/playground-swing-max.glb) (1.660)
+
+### Nestschaukel
+
+![Nestschaukel](img/playground-basketswing.jpg)
+
+Geflochtenes Rundnest an Seilen in einem Holzgestell.
+
+[`playground-basketswing.glb`](models/playground/playground-basketswing.glb) (288 Dreiecke) · [`playground-basketswing-max.glb`](models/playground/playground-basketswing-max.glb) (940)
+
+### Kletterpyramide
+
+![Kletterpyramide](img/playground-climb.jpg)
+
+Seilnetz an einem Stahlmast.
+
+[`playground-climb.glb`](models/playground/playground-climb.glb) (244 Dreiecke) · [`playground-climb-max.glb`](models/playground/playground-climb-max.glb) (1.128)
+
+### Wippe
+
+![Wippe](img/playground-seesaw.jpg)
+
+Rundholzbalken mit Sitzen, Haltegriffen und Gummipuffern.
+
+[`playground-seesaw.glb`](models/playground/playground-seesaw.glb) (304 Dreiecke) · [`playground-seesaw-max.glb`](models/playground/playground-seesaw-max.glb) (592)
+
+### Federpferd
+
+![Federpferd](img/playground-springy.jpg)
+
+Wipptier auf einer Spiralfeder.
+
+[`playground-springy.glb`](models/playground/playground-springy.glb) (468 Dreiecke) · [`playground-springy-max.glb`](models/playground/playground-springy-max.glb) (1.374)
+
+### Drehkarussell
+
+![Drehkarussell](img/playground-roundabout.jpg)
+
+Holzboden, Haltestangen und Mittelrad.
+
+[`playground-roundabout.glb`](models/playground/playground-roundabout.glb) (444 Dreiecke) · [`playground-roundabout-max.glb`](models/playground/playground-roundabout-max.glb) (1.072)
+
+### Spielhaus
+
+![Spielhaus](img/playground-playhouse.jpg)
+
+Bretterhaus mit Tür, Fenstern, Bank und Satteldach.
+
+[`playground-playhouse.glb`](models/playground/playground-playhouse.glb) (308 Dreiecke) · [`playground-playhouse-max.glb`](models/playground/playground-playhouse-max.glb) (664)
+
+### Sandkasten
+
+![Sandkasten](img/playground-sandpit.jpg)
+
+Rundholzrahmen mit Sitzecken, Sandhaufen, Eimer und Schaufel.
+
+[`playground-sandpit.glb`](models/playground/playground-sandpit.glb) (268 Dreiecke) · [`playground-sandpit-max.glb`](models/playground/playground-sandpit-max.glb) (448)
+
+### Balancierstrecke
+
+![Balancierstrecke](img/playground-balance.jpg)
+
+Rundholzbalken mit Stufenpfosten.
+
+[`playground-balance.glb`](models/playground/playground-balance.glb) (234 Dreiecke) · [`playground-balance-max.glb`](models/playground/playground-balance-max.glb) (484)
+
+### Seilbahn
+
+![Seilbahn](img/playground-zipwire.jpg)
+
+16 m Drahtseil zwischen zwei Holzböcken mit Sitzteller.
+
+[`playground-zipwire.glb`](models/playground/playground-zipwire.glb) (174 Dreiecke) · [`playground-zipwire-max.glb`](models/playground/playground-zipwire-max.glb) (314)
+
+### Bodentrampolin
+
+![Bodentrampolin](img/playground-trampoline.jpg)
+
+Ebenerdiges Sprungtuch mit Randpolster.
+
+[`playground-trampoline.glb`](models/playground/playground-trampoline.glb) (200 Dreiecke) · [`playground-trampoline-max.glb`](models/playground/playground-trampoline-max.glb) (600)
+
 ## Brunnen
 
 Dateien: [`models/fountains/`](models/fountains/), Skript: [`scripts/build_fountains.py`](scripts/build_fountains.py)
@@ -357,6 +457,7 @@ blender -b --factory-startup -P scripts/build_bus.py
 blender -b --factory-startup -P scripts/build_cars.py
 blender -b --factory-startup -P scripts/build_trains.py
 blender -b --factory-startup -P scripts/build_fountains.py
+blender -b --factory-startup -P scripts/build_playground.py
 blender -b --factory-startup -P scripts/build_pedal_boats.py
 blender -b --factory-startup -P scripts/render_catalog.py -- renders sedan tram emu deck
 python3 scripts/build_pages.py   # Galerie (index.html) aus dieser README

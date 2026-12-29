@@ -4,7 +4,7 @@
  "attribution": "Michael van Bonn, 3dcity.live, CC BY 4.0",
  "website": "https://3dcity.live",
  "format": "glTF 2.0 binary (.glb)",
- "units": "metres, Y up; vehicles and trains face +X, fountains face +Z",
+ "units": "metres, Y up; vehicles and trains face +X, playground equipment and fountains face +Z",
  "models": [
   {
    "id": "solo-bus",
@@ -459,6 +459,186 @@
    ],
    "glb_fine": [
     "https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-slide",
+   "name": "Spielturm mit Rutsche",
+   "category": "Spielplatz",
+   "description": "Holzturm mit Satteldach, Sprossenleiter und gebogener Rutsche.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-slide",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-slide.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-slide.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-slide-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-swing",
+   "name": "Doppelschaukel",
+   "category": "Spielplatz",
+   "description": "Zwei Bretter an Ketten in einem Holzgestell.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-swing",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-swing.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-swing.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-swing-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-basketswing",
+   "name": "Nestschaukel",
+   "category": "Spielplatz",
+   "description": "Geflochtenes Rundnest an Seilen in einem Holzgestell.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-basketswing",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-basketswing.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-basketswing.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-basketswing-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-climb",
+   "name": "Kletterpyramide",
+   "category": "Spielplatz",
+   "description": "Seilnetz an einem Stahlmast.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-climb",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-climb.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-climb.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-climb-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-seesaw",
+   "name": "Wippe",
+   "category": "Spielplatz",
+   "description": "Rundholzbalken mit Sitzen, Haltegriffen und Gummipuffern.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-seesaw",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-seesaw.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-seesaw.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-seesaw-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-springy",
+   "name": "Federpferd",
+   "category": "Spielplatz",
+   "description": "Wipptier auf einer Spiralfeder.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-springy",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-springy.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-springy.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-springy-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-roundabout",
+   "name": "Drehkarussell",
+   "category": "Spielplatz",
+   "description": "Holzboden, Haltestangen und Mittelrad.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-roundabout",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-roundabout.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-roundabout.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-roundabout-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-playhouse",
+   "name": "Spielhaus",
+   "category": "Spielplatz",
+   "description": "Bretterhaus mit Tür, Fenstern, Bank und Satteldach.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-playhouse",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-playhouse.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-playhouse.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-playhouse-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-sandpit",
+   "name": "Sandkasten",
+   "category": "Spielplatz",
+   "description": "Rundholzrahmen mit Sitzecken, Sandhaufen, Eimer und Schaufel.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-sandpit",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-sandpit.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-sandpit.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-sandpit-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-balance",
+   "name": "Balancierstrecke",
+   "category": "Spielplatz",
+   "description": "Rundholzbalken mit Stufenpfosten.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-balance",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-balance.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-balance.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-balance-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-zipwire",
+   "name": "Seilbahn",
+   "category": "Spielplatz",
+   "description": "16 m Drahtseil zwischen zwei Holzböcken mit Sitzteller.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-zipwire",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-zipwire.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-zipwire.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-zipwire-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "playground-trampoline",
+   "name": "Bodentrampolin",
+   "category": "Spielplatz",
+   "description": "Ebenerdiges Sprungtuch mit Randpolster.",
+   "page": "https://mvb78.github.io/3dcity-assets/#playground-trampoline",
+   "image": "https://mvb78.github.io/3dcity-assets/img/playground-trampoline.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-trampoline.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/playground/playground-trampoline-max.glb"
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/"
   },

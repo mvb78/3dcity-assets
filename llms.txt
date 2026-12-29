@@ -1,10 +1,10 @@
 # Freie 3D-Modelle von 3dcity.live (free 3D models)
 
-> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams, fountains and Cologne Cathedral by Michael van Bonn. Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.
+> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams, playground equipment, fountains and Cologne Cathedral by Michael van Bonn. Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.
 
 Attribution: "3D models by Michael van Bonn, 3dcity.live (https://3dcity.live), CC BY 4.0"
 
-Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains face +Z. No textures, no UVs; recolour by material name (for example `paint`). Each model has a slim and a fine (`-max`) file.
+Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, playground equipment and fountains face +Z. No textures, no UVs; recolour by material name (for example `paint`). Each model has a slim and a fine (`-max`) file.
 
 ## Catalogue
 
@@ -53,6 +53,21 @@ Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains fa
 - Rettungswagen: Hoher Kastenwagen mit Streifen und Blaulicht. Files: [ambulance.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance.glb), [ambulance-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/ambulance-max.glb)
 - Lkw: Verteiler-Lkw mit Fahrerhaus und Kofferaufbau. Files: [truck.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/truck.glb), [truck-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/truck-max.glb)
 - Müllwagen: Drei Achsen, Presscontainer und Schüttung am Heck, in Orange. Files: [garbage-truck.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck.glb), [garbage-truck-max.glb](https://mvb78.github.io/3dcity-assets/models/vehicles/garbage-truck-max.glb)
+
+## Spielplatz
+
+- Spielturm mit Rutsche: Holzturm mit Satteldach, Sprossenleiter und gebogener Rutsche. Files: [playground-slide.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-slide.glb), [playground-slide-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-slide-max.glb)
+- Doppelschaukel: Zwei Bretter an Ketten in einem Holzgestell. Files: [playground-swing.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-swing.glb), [playground-swing-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-swing-max.glb)
+- Nestschaukel: Geflochtenes Rundnest an Seilen in einem Holzgestell. Files: [playground-basketswing.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-basketswing.glb), [playground-basketswing-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-basketswing-max.glb)
+- Kletterpyramide: Seilnetz an einem Stahlmast. Files: [playground-climb.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-climb.glb), [playground-climb-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-climb-max.glb)
+- Wippe: Rundholzbalken mit Sitzen, Haltegriffen und Gummipuffern. Files: [playground-seesaw.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-seesaw.glb), [playground-seesaw-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-seesaw-max.glb)
+- Federpferd: Wipptier auf einer Spiralfeder. Files: [playground-springy.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-springy.glb), [playground-springy-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-springy-max.glb)
+- Drehkarussell: Holzboden, Haltestangen und Mittelrad. Files: [playground-roundabout.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-roundabout.glb), [playground-roundabout-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-roundabout-max.glb)
+- Spielhaus: Bretterhaus mit Tür, Fenstern, Bank und Satteldach. Files: [playground-playhouse.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-playhouse.glb), [playground-playhouse-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-playhouse-max.glb)
+- Sandkasten: Rundholzrahmen mit Sitzecken, Sandhaufen, Eimer und Schaufel. Files: [playground-sandpit.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-sandpit.glb), [playground-sandpit-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-sandpit-max.glb)
+- Balancierstrecke: Rundholzbalken mit Stufenpfosten. Files: [playground-balance.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-balance.glb), [playground-balance-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-balance-max.glb)
+- Seilbahn: 16 m Drahtseil zwischen zwei Holzböcken mit Sitzteller. Files: [playground-zipwire.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-zipwire.glb), [playground-zipwire-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-zipwire-max.glb)
+- Bodentrampolin: Ebenerdiges Sprungtuch mit Randpolster. Files: [playground-trampoline.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-trampoline.glb), [playground-trampoline-max.glb](https://mvb78.github.io/3dcity-assets/models/playground/playground-trampoline-max.glb)
 
 ## Brunnen
 
