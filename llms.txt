@@ -71,6 +71,9 @@ Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, playground e
 
 ## Brunnen
 
+- Brander Stier, Aachen: Stehender Stier mit erhobenem Kopf auf einer flachen Steinplatte. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht). Files: [stier.glb](https://mvb78.github.io/3dcity-assets/models/fountains/stier.glb), [stier-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/stier-max.glb)
+- Bauersfrau und Teufel, Aachen: Die Lousbergsage: Der Teufel, gebeugt unter seinem Sandsack, trifft die Bauersfrau mit dem Korb voll durchgelaufener Schuhe. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht). Files: [teufel.glb](https://mvb78.github.io/3dcity-assets/models/fountains/teufel.glb), [teufel-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/teufel-max.glb)
+- Seepferdchenbrunnen, Aachen: Rundes Becken aus dunklem Stein, vier Seepferdchen um eine Säule mit Schalenaufsatz. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht). Files: [seepferdchen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen.glb), [seepferdchen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen-max.glb)
 - Karlsbrunnen, Aachen: Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische. Files: [karlsbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen.glb), [karlsbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb)
 - Tritonenbrunnen, Düsseldorf: Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln. Files: [tritonenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen.glb), [tritonenbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb)
 

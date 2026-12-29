@@ -643,6 +643,51 @@
    "license": "https://creativecommons.org/licenses/by/4.0/"
   },
   {
+   "id": "stier",
+   "name": "Brander Stier, Aachen",
+   "category": "Brunnen",
+   "description": "Stehender Stier mit erhobenem Kopf auf einer flachen Steinplatte. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).",
+   "page": "https://mvb78.github.io/3dcity-assets/#stier",
+   "image": "https://mvb78.github.io/3dcity-assets/img/stier.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/stier.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/stier-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "teufel",
+   "name": "Bauersfrau und Teufel, Aachen",
+   "category": "Brunnen",
+   "description": "Die Lousbergsage: Der Teufel, gebeugt unter seinem Sandsack, trifft die Bauersfrau mit dem Korb voll durchgelaufener Schuhe. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).",
+   "page": "https://mvb78.github.io/3dcity-assets/#teufel",
+   "image": "https://mvb78.github.io/3dcity-assets/img/teufel.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/teufel.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/teufel-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "seepferdchen",
+   "name": "Seepferdchenbrunnen, Aachen",
+   "category": "Brunnen",
+   "description": "Rundes Becken aus dunklem Stein, vier Seepferdchen um eine Säule mit Schalenaufsatz. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).",
+   "page": "https://mvb78.github.io/3dcity-assets/#seepferdchen",
+   "image": "https://mvb78.github.io/3dcity-assets/img/seepferdchen.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen-max.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
    "id": "karlsbrunnen",
    "name": "Karlsbrunnen, Aachen",
    "category": "Brunnen",

@@ -376,6 +376,30 @@ Ebenerdiges Sprungtuch mit Randpolster.
 
 Dateien: [`models/fountains/`](models/fountains/), Skript: [`scripts/build_fountains.py`](scripts/build_fountains.py)
 
+### Brander Stier, Aachen
+
+![Brander Stier, Aachen](img/stier.jpg)
+
+Stehender Stier mit erhobenem Kopf auf einer flachen Steinplatte. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).
+
+[`stier.glb`](models/fountains/stier.glb) (2.724 Dreiecke) · [`stier-max.glb`](models/fountains/stier-max.glb) (30.376)
+
+### Bauersfrau und Teufel, Aachen
+
+![Bauersfrau und Teufel, Aachen](img/teufel.jpg)
+
+Die Lousbergsage: Der Teufel, gebeugt unter seinem Sandsack, trifft die Bauersfrau mit dem Korb voll durchgelaufener Schuhe. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).
+
+[`teufel.glb`](models/fountains/teufel.glb) (4.200 Dreiecke) · [`teufel-max.glb`](models/fountains/teufel-max.glb) (45.328)
+
+### Seepferdchenbrunnen, Aachen
+
+![Seepferdchenbrunnen, Aachen](img/seepferdchen.jpg)
+
+Rundes Becken aus dunklem Stein, vier Seepferdchen um eine Säule mit Schalenaufsatz. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht).
+
+[`seepferdchen.glb`](models/fountains/seepferdchen.glb) (4.570 Dreiecke) · [`seepferdchen-max.glb`](models/fountains/seepferdchen-max.glb) (43.268)
+
 ### Karlsbrunnen, Aachen
 
 ![Karlsbrunnen, Aachen](img/karlsbrunnen.jpg)
