@@ -344,7 +344,7 @@ Dateien: [`models/buildings/`](models/buildings/). Aus Programmcode erzeugt, ohn
 
 ![Kölner Dom](img/cologne-cathedral.jpg)
 
-Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor mit Kapellenkranz, Vierungsturm und Sakristei. Freie Nachbildung, keine maßgetreue Kopie; Grundriss nach dem amtlichen LoD2-Gebäudemodell (Geobasis NRW, dl-de/zero-2-0), Turmhöhen 157,4 m und 109 m, x zeigt nach Osten.
+Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor mit Kapellenkranz, Vierungsturm und Sakristei. Freie Nachbildung, keine maßgetreue Kopie. Der Name „Kölner Dom“ bezeichnet nur das nachgebildete Bauwerk; es besteht keine Verbindung zur Hohen Domkirche oder zur Dombauhütte. Grundriss nach dem amtlichen LoD2-Gebäudemodell (Geobasis NRW, dl-de/zero-2-0), Turmhöhen 157,4 m und 109 m, x zeigt nach Osten.
 
 [`cologne-cathedral.glb`](models/buildings/cologne-cathedral.glb) (32.732 Dreiecke) · [`cologne-cathedral-max.glb`](models/buildings/cologne-cathedral-max.glb) (40.602)
 
