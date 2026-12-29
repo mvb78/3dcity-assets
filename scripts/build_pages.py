@@ -98,7 +98,7 @@ write("models.json", json.dumps({"title": "Freie 3D-Modelle von 3dcity.live", "l
                                  "models": models}, ensure_ascii=False, indent=1) + "\n")
 
 llms = [f"# Freie 3D-Modelle von 3dcity.live (free 3D models)", "",
-        f"> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams and fountains by {AUTHOR}. "
+        f"> Self-built glTF (.glb) models of buses, cars, vans, trucks, trains, trams, fountains and Cologne Cathedral by {AUTHOR}. "
         "Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.", "",
         f"Attribution: \"3D models by {AUTHOR}, 3dcity.live (https://3dcity.live), CC BY 4.0\"", "",
         "Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, fountains face +Z. No textures, no UVs; "

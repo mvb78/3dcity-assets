@@ -1,4 +1,4 @@
-# 3D-Modelle: Busse, Autos, Züge, Trams und Brunnen
+# 3D-Modelle: Busse, Autos, Züge, Trams, Brunnen und der Kölner Dom
 
 > ### 🏙️ Diese Modelle fahren und stehen in den 3D-Stadtwelten von **[3dcity.live](https://3dcity.live)**
 > Schau sie dir dort in Bewegung an: **https://3dcity.live**
@@ -8,7 +8,7 @@
 Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
 Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Michael van Bonn und [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
-*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, fountains and pedal boats. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
+*Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, fountains, pedal boats and Cologne Cathedral. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
 
 Für Programme und KI-Assistenten: [`llms.txt`](llms.txt) und [`models.json`](models.json).
 
@@ -335,6 +335,18 @@ Motorboot-Form mit spitzem Bug, rotem Rumpf, Lenkrad, Haltebügel, zwei Vordersi
 Offenes Grachtenboot mit dunklem Rumpf, Tau-Stoßleiste, Sitzbänken an den Seiten, Tisch, Ruderpinne und Elektro-Außenborder. CC0 1.0.
 
 [`sloep-boat.glb`](models/boats/sloep-boat.glb) (3.070 Dreiecke) · [`sloep-boat-max.glb`](models/boats/sloep-boat-max.glb) (26.466)
+
+## Gebäude
+
+Dateien: [`models/buildings/`](models/buildings/). Aus Programmcode erzeugt, ohne Fotos oder fremde Modelle.
+
+### Kölner Dom
+
+![Kölner Dom](img/cologne-cathedral.jpg)
+
+Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor mit Kapellenkranz, Vierungsturm und Sakristei. Freie Nachbildung, keine maßgetreue Kopie; Grundriss nach dem amtlichen LoD2-Gebäudemodell (Geobasis NRW, dl-de/zero-2-0), Turmhöhen 157,4 m und 109 m, x zeigt nach Osten.
+
+[`cologne-cathedral.glb`](models/buildings/cologne-cathedral.glb) (32.732 Dreiecke) · [`cologne-cathedral-max.glb`](models/buildings/cologne-cathedral-max.glb) (40.602)
 
 ## Selbst erzeugen
 
