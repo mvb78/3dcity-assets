@@ -76,6 +76,8 @@ Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, playground e
 - Seepferdchenbrunnen, Aachen: Rundes Becken aus dunklem Stein, vier Seepferdchen um eine Säule mit Schalenaufsatz. Eigener Entwurf, keine Nachbildung des Originals (Urheberrecht). Files: [seepferdchen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen.glb), [seepferdchen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/seepferdchen-max.glb)
 - Karlsbrunnen, Aachen: Achteckiges Steinbecken, Bronzeschale auf einem Schaft, darauf die Kaiserfigur mit Krone, Reichsapfel und Zepter. Vier wasserspeiende Fische. Files: [karlsbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen.glb), [karlsbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/karlsbrunnen-max.glb)
 - Tritonenbrunnen, Düsseldorf: Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fisch und zwei Putten mit Muscheln. Files: [tritonenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen.glb), [tritonenbrunnen-max.glb](https://mvb78.github.io/3dcity-assets/models/fountains/tritonenbrunnen-max.glb)
+- Heinzelmännchenbrunnen, Köln: Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899. Files: [heinzelmaennchenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/koeln/heinzelmaennchenbrunnen.glb)
+- Jan-von-Werth-Brunnen, Köln: Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884. Files: [jan-von-werth-brunnen.glb](https://mvb78.github.io/3dcity-assets/models/koeln/jan-von-werth-brunnen.glb)
 
 ## Boote
 
@@ -88,14 +90,9 @@ Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, playground e
 ## Gebäude
 
 - Kölner Dom: Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor mit Kapellenkranz, Vierungsturm und Sakristei. Freie Nachbildung, keine maßgetreue Kopie. Der Name „Kölner Dom“ bezeichnet nur das nachgebildete Bauwerk; es besteht keine Verbindung zur Hohen Domkirche oder zur Dombauhütte. Grundriss nach dem amtlichen LoD2-Gebäudemodell (Geobasis NRW, dl-de/zero-2-0), Turmhöhen 157,4 m und 109 m, x zeigt nach Osten. Files: [cologne-cathedral.glb](https://mvb78.github.io/3dcity-assets/models/buildings/cologne-cathedral.glb), [cologne-cathedral-max.glb](https://mvb78.github.io/3dcity-assets/models/buildings/cologne-cathedral-max.glb)
-
-## Köln
-
 - Groß St. Martin, Köln: Romanische Kirche mit drei Konchen, Zwerggalerien und dem 75 m hohen Vierungsturm mit vier Ecktürmen. Turmhöhe veröffentlicht, übrige Maße geschätzt. Files: [gross-st-martin-koeln.glb](https://mvb78.github.io/3dcity-assets/models/koeln/gross-st-martin-koeln.glb)
 - Hahnentorburg, Köln: Mittelalterliches Stadttor mit zwei halbrunden Türmen, Durchfahrt und Zinnen. Files: [hahnentorburg.glb](https://mvb78.github.io/3dcity-assets/models/koeln/hahnentorburg.glb)
 - Severinstorburg, Köln: Eckiger Torturm mit Zeltdach, Anbauten und Zinnen. Files: [severinstorburg.glb](https://mvb78.github.io/3dcity-assets/models/koeln/severinstorburg.glb)
 - Eigelsteintorburg, Köln: Torhaus zwischen zwei Flankentürmen mit Basaltsockel und Zinnen. Files: [eigelsteintorburg.glb](https://mvb78.github.io/3dcity-assets/models/koeln/eigelsteintorburg.glb)
 - Rathausturm und Rathauslaube, Köln: Der 61 m hohe Ratsturm mit barocker Haube und die zweigeschossige Renaissance-Laube. Turmhöhe veröffentlicht, übrige Maße geschätzt. Files: [rathausturm-koeln.glb](https://mvb78.github.io/3dcity-assets/models/koeln/rathausturm-koeln.glb)
 - Gürzenich, Köln: Gotisches Festhaus mit hohen Spitzbogenfenstern, Zinnen, Ecktürmchen und Walmdach, vereinfacht. Files: [guerzenich.glb](https://mvb78.github.io/3dcity-assets/models/koeln/guerzenich.glb)
-- Heinzelmännchenbrunnen, Köln: Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899. Files: [heinzelmaennchenbrunnen.glb](https://mvb78.github.io/3dcity-assets/models/koeln/heinzelmaennchenbrunnen.glb)
-- Jan-von-Werth-Brunnen, Köln: Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884. Files: [jan-von-werth-brunnen.glb](https://mvb78.github.io/3dcity-assets/models/koeln/jan-von-werth-brunnen.glb)

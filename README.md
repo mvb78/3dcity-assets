@@ -416,6 +416,24 @@ Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fi
 
 [`tritonenbrunnen.glb`](models/fountains/tritonenbrunnen.glb) (8.416 Dreiecke) · [`tritonenbrunnen-max.glb`](models/fountains/tritonenbrunnen-max.glb) (97.646)
 
+Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
+
+### Heinzelmännchenbrunnen, Köln
+
+![Heinzelmännchenbrunnen, Köln](img/heinzelmaennchenbrunnen.jpg)
+
+Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899.
+
+[`heinzelmaennchenbrunnen.glb`](models/koeln/heinzelmaennchenbrunnen.glb) (1.613 Dreiecke)
+
+### Jan-von-Werth-Brunnen, Köln
+
+![Jan-von-Werth-Brunnen, Köln](img/jan-von-werth-brunnen.jpg)
+
+Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884.
+
+[`jan-von-werth-brunnen.glb`](models/koeln/jan-von-werth-brunnen.glb) (580 Dreiecke)
+
 ## Boote
 
 Dateien: [`models/boats/`](models/boats/), Skript: [`scripts/build_pedal_boats.py`](scripts/build_pedal_boats.py). Modelle und Bilder der Boote stehen unter [CC0 1.0](models/boats/LICENSE).
@@ -472,9 +490,7 @@ Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor 
 
 [`cologne-cathedral.glb`](models/buildings/cologne-cathedral.glb) (32.732 Dreiecke) · [`cologne-cathedral-max.glb`](models/buildings/cologne-cathedral-max.glb) (40.602)
 
-## Köln
-
-Dateien: [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
+Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
 
 ### Groß St. Martin, Köln
 
@@ -523,22 +539,6 @@ Der 61 m hohe Ratsturm mit barocker Haube und die zweigeschossige Renaissance-La
 Gotisches Festhaus mit hohen Spitzbogenfenstern, Zinnen, Ecktürmchen und Walmdach, vereinfacht.
 
 [`guerzenich.glb`](models/koeln/guerzenich.glb) (10.217 Dreiecke)
-
-### Heinzelmännchenbrunnen, Köln
-
-![Heinzelmännchenbrunnen, Köln](img/heinzelmaennchenbrunnen.jpg)
-
-Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899.
-
-[`heinzelmaennchenbrunnen.glb`](models/koeln/heinzelmaennchenbrunnen.glb) (1.613 Dreiecke)
-
-### Jan-von-Werth-Brunnen, Köln
-
-![Jan-von-Werth-Brunnen, Köln](img/jan-von-werth-brunnen.jpg)
-
-Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884.
-
-[`jan-von-werth-brunnen.glb`](models/koeln/jan-von-werth-brunnen.glb) (580 Dreiecke)
 
 ## Selbst erzeugen
 
