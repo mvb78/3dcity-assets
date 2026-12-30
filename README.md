@@ -416,7 +416,7 @@ Balustrade mit Vasen, langes Becken, ein Triton mit Lanze über einem großen Fi
 
 [`tritonenbrunnen.glb`](models/fountains/tritonenbrunnen.glb) (8.416 Dreiecke) · [`tritonenbrunnen-max.glb`](models/fountains/tritonenbrunnen-max.glb) (97.646)
 
-Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
+Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts) und [koelnChurches.ts](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koelnChurches.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
 
 ### Heinzelmännchenbrunnen, Köln
 
@@ -490,7 +490,7 @@ Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor 
 
 [`cologne-cathedral.glb`](models/buildings/cologne-cathedral.glb) (32.732 Dreiecke) · [`cologne-cathedral-max.glb`](models/buildings/cologne-cathedral-max.glb) (40.602)
 
-Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
+Kölner Modelle: Dateien in [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts) und [koelnChurches.ts](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koelnChurches.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
 
 ### Groß St. Martin, Köln
 
@@ -539,6 +539,94 @@ Der 61 m hohe Ratsturm mit barocker Haube und die zweigeschossige Renaissance-La
 Gotisches Festhaus mit hohen Spitzbogenfenstern, Zinnen, Ecktürmchen und Walmdach, vereinfacht.
 
 [`guerzenich.glb`](models/koeln/guerzenich.glb) (10.217 Dreiecke)
+
+### St. Aposteln, Köln
+
+![St. Aposteln, Köln](img/st-aposteln-koeln.jpg)
+
+Romanische Kirche. Drei Konchen, Westturm von etwa 67 m und zwei runde Treppentürme. Stark vereinfacht, Maße geschätzt.
+
+[`st-aposteln-koeln.glb`](models/koeln/st-aposteln-koeln.glb) (31.501 Dreiecke)
+
+### St. Gereon, Köln
+
+![St. Gereon, Köln](img/st-gereon-koeln.jpg)
+
+Romanische Kirche. Das zehneckige Dekagon mit Kuppel, Langchor und zwei Osttürme. Stark vereinfacht, Maße geschätzt.
+
+[`st-gereon-koeln.glb`](models/koeln/st-gereon-koeln.glb) (20.125 Dreiecke)
+
+### St. Maria im Kapitol, Köln
+
+![St. Maria im Kapitol, Köln](img/st-maria-im-kapitol-koeln.jpg)
+
+Romanische Kirche. Kleeblattchor mit drei Konchen und niedriger Westturm. Stark vereinfacht, Maße geschätzt.
+
+[`st-maria-im-kapitol-koeln.glb`](models/koeln/st-maria-im-kapitol-koeln.glb) (24.410 Dreiecke)
+
+### St. Pantaleon, Köln
+
+![St. Pantaleon, Köln](img/st-pantaleon-koeln.jpg)
+
+Romanische Kirche. Westwerk mit Mittelturm und zwei Flankentürmen. Stark vereinfacht, Maße geschätzt.
+
+[`st-pantaleon-koeln.glb`](models/koeln/st-pantaleon-koeln.glb) (20.619 Dreiecke)
+
+### St. Severin, Köln
+
+![St. Severin, Köln](img/st-severin-koeln.jpg)
+
+Romanische Kirche. Westturm von 79 m, langes Schiff und zwei kleine Osttürme. Stark vereinfacht, Maße geschätzt.
+
+[`st-severin-koeln.glb`](models/koeln/st-severin-koeln.glb) (17.339 Dreiecke)
+
+### St. Ursula, Köln
+
+![St. Ursula, Köln](img/st-ursula-koeln.jpg)
+
+Romanische Kirche. Westturm mit geschweifter Haube, Schiff und Querhaus. Stark vereinfacht, Maße geschätzt.
+
+[`st-ursula-koeln.glb`](models/koeln/st-ursula-koeln.glb) (14.581 Dreiecke)
+
+### St. Kunibert, Köln
+
+![St. Kunibert, Köln](img/st-kunibert-koeln.jpg)
+
+Romanische Kirche. Großer Westturm, Querhaus und zwei Osttürme. Stark vereinfacht, Maße geschätzt.
+
+[`st-kunibert-koeln.glb`](models/koeln/st-kunibert-koeln.glb) (20.105 Dreiecke)
+
+### St. Andreas, Köln
+
+![St. Andreas, Köln](img/st-andreas-koeln.jpg)
+
+Romanische Kirche. Achteckiger Vierungsturm und hoher Chor. Stark vereinfacht, Maße geschätzt.
+
+[`st-andreas-koeln.glb`](models/koeln/st-andreas-koeln.glb) (12.889 Dreiecke)
+
+### St. Georg, Köln
+
+![St. Georg, Köln](img/st-georg-koeln.jpg)
+
+Romanische Kirche. Gedrungener Westbau mit Walmdach und niedriges Schiff. Stark vereinfacht, Maße geschätzt.
+
+[`st-georg-koeln.glb`](models/koeln/st-georg-koeln.glb) (10.829 Dreiecke)
+
+### St. Maria in Lyskirchen, Köln
+
+![St. Maria in Lyskirchen, Köln](img/st-maria-lyskirchen-koeln.jpg)
+
+Romanische Kirche. Kleine Kirche am Rhein mit einem Turm. Stark vereinfacht, Maße geschätzt.
+
+[`st-maria-lyskirchen-koeln.glb`](models/koeln/st-maria-lyskirchen-koeln.glb) (5.373 Dreiecke)
+
+### St. Cäcilien, Köln
+
+![St. Cäcilien, Köln](img/st-caecilien-koeln.jpg)
+
+Romanische Kirche. Schlichte Basilika ohne Turm, heute Museum Schnütgen. Stark vereinfacht, Maße geschätzt.
+
+[`st-caecilien-koeln.glb`](models/koeln/st-caecilien-koeln.glb) (5.252 Dreiecke)
 
 ## Selbst erzeugen
 
