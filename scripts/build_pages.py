@@ -33,7 +33,7 @@ for block in re.split(r"^## ", body, flags=re.M)[1:]:
         files = re.findall(r"\]\((models/[\w/-]+\.glb)\)", part)
         item = {"id": key, "category": title, "name": name, "image": image, "text": text}
         if files:
-            item["slim"], item["fine"] = files
+            item["slim"], item["fine"] = files[0], files[-1]
             item["parts"] = [[0, 0, False]]
         else:
             prefix, step = TRAINS[key]
@@ -46,8 +46,9 @@ for block in re.split(r"^## ", body, flags=re.M)[1:]:
 
 def card(item, index):
     single = isinstance(item["slim"], str)
+    both = single and item["slim"] != item["fine"]
     links = (f'<a href="{item["slim"]}" download>Schlank (.glb)</a><a href="{item["fine"]}" download>Fein (.glb)</a>'
-             if single else "<span>Aus Endwagen und Mittelwagen zusammengesetzt</span>")
+             if both else f'<a href="{item["slim"]}" download>Modell (.glb)</a>' if single else "<span>Aus Endwagen und Mittelwagen zusammengesetzt</span>")
     e = html.escape
     return (f'<article id="{item["id"]}"><button class="shot" data-i="{index}" aria-label="{e(item["name"])} in 3D ansehen">'
             f'<img src="{item["image"]}" alt="{e(item["name"])}" width="960" height="540" loading="lazy">'
@@ -83,7 +84,7 @@ graph = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": BAS
                  "genre": m["category"], "image": m["image"], "license": m["license"], "creator": person, "creditText": CREDIT,
                  "isAccessibleForFree": True,
                  "encoding": [{"@type": "MediaObject", "contentUrl": u, "encodingFormat": "model/gltf-binary"}
-                              for u in m["glb"] + m["glb_fine"]]}}
+                              for u in dict.fromkeys(m["glb"] + m["glb_fine"])]}}
              for i, m in enumerate(models)]}}
 
 
@@ -102,14 +103,14 @@ llms = [f"# Freie 3D-Modelle von 3dcity.live (free 3D models)", "",
         "Free to use, also commercially, under CC BY 4.0, the pedal boats under CC0 1.0 (generator scripts: MIT). Used in the 3D city worlds of https://3dcity.live.", "",
         f"Attribution: \"3D models by {AUTHOR}, 3dcity.live (https://3dcity.live), CC BY 4.0\"", "",
         "Format: binary glTF 2.0, metres, Y up. Vehicles and trains face +X, playground equipment and fountains face +Z. No textures, no UVs; "
-        "recolour by material name (for example `paint`). Each model has a slim and a fine (`-max`) file.", "",
+        "recolour by material name (for example `paint`). Most models have a slim and a fine (`-max`) file, the Cologne landmarks have one.", "",
         "## Catalogue", "", f"- [models.json]({BASE}models.json): machine-readable list with all file URLs",
         f"- [Gallery]({BASE}): pictures and 3D viewer (German)",
         "- [Source and scripts](https://github.com/mvb78/3dcity-assets)", ""]
 for sec in sections:
     llms += [f"## {sec['title']}", ""]
     for m in (m for m in models if m["category"] == sec["title"]):
-        links = ", ".join(f"[{u.rsplit('/', 1)[1]}]({u})" for u in m["glb"] + m["glb_fine"])
+        links = ", ".join(f"[{u.rsplit('/', 1)[1]}]({u})" for u in dict.fromkeys(m["glb"] + m["glb_fine"]))
         llms.append(f"- {m['name']}: {m['text'] if 'text' in m else m['description']} Files: {links}")
     llms.append("")
 write("llms.txt", "\n".join(llms))

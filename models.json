@@ -806,6 +806,126 @@
     "https://mvb78.github.io/3dcity-assets/models/buildings/cologne-cathedral-max.glb"
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "gross-st-martin-koeln",
+   "name": "Groß St. Martin, Köln",
+   "category": "Köln",
+   "description": "Romanische Kirche mit drei Konchen, Zwerggalerien und dem 75 m hohen Vierungsturm mit vier Ecktürmen. Turmhöhe veröffentlicht, übrige Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#gross-st-martin-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/gross-st-martin-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/gross-st-martin-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/gross-st-martin-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "hahnentorburg",
+   "name": "Hahnentorburg, Köln",
+   "category": "Köln",
+   "description": "Mittelalterliches Stadttor mit zwei halbrunden Türmen, Durchfahrt und Zinnen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#hahnentorburg",
+   "image": "https://mvb78.github.io/3dcity-assets/img/hahnentorburg.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/hahnentorburg.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/hahnentorburg.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "severinstorburg",
+   "name": "Severinstorburg, Köln",
+   "category": "Köln",
+   "description": "Eckiger Torturm mit Zeltdach, Anbauten und Zinnen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#severinstorburg",
+   "image": "https://mvb78.github.io/3dcity-assets/img/severinstorburg.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/severinstorburg.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/severinstorburg.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "eigelsteintorburg",
+   "name": "Eigelsteintorburg, Köln",
+   "category": "Köln",
+   "description": "Torhaus zwischen zwei Flankentürmen mit Basaltsockel und Zinnen.",
+   "page": "https://mvb78.github.io/3dcity-assets/#eigelsteintorburg",
+   "image": "https://mvb78.github.io/3dcity-assets/img/eigelsteintorburg.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/eigelsteintorburg.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/eigelsteintorburg.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "rathausturm-koeln",
+   "name": "Rathausturm und Rathauslaube, Köln",
+   "category": "Köln",
+   "description": "Der 61 m hohe Ratsturm mit barocker Haube und die zweigeschossige Renaissance-Laube. Turmhöhe veröffentlicht, übrige Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#rathausturm-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/rathausturm-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/rathausturm-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/rathausturm-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "guerzenich",
+   "name": "Gürzenich, Köln",
+   "category": "Köln",
+   "description": "Gotisches Festhaus mit hohen Spitzbogenfenstern, Zinnen, Ecktürmchen und Walmdach, vereinfacht.",
+   "page": "https://mvb78.github.io/3dcity-assets/#guerzenich",
+   "image": "https://mvb78.github.io/3dcity-assets/img/guerzenich.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/guerzenich.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/guerzenich.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "heinzelmaennchenbrunnen",
+   "name": "Heinzelmännchenbrunnen, Köln",
+   "category": "Köln",
+   "description": "Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899.",
+   "page": "https://mvb78.github.io/3dcity-assets/#heinzelmaennchenbrunnen",
+   "image": "https://mvb78.github.io/3dcity-assets/img/heinzelmaennchenbrunnen.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/heinzelmaennchenbrunnen.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/heinzelmaennchenbrunnen.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "jan-von-werth-brunnen",
+   "name": "Jan-von-Werth-Brunnen, Köln",
+   "category": "Köln",
+   "description": "Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884.",
+   "page": "https://mvb78.github.io/3dcity-assets/#jan-von-werth-brunnen",
+   "image": "https://mvb78.github.io/3dcity-assets/img/jan-von-werth-brunnen.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/jan-von-werth-brunnen.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/jan-von-werth-brunnen.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   }
  ]
 }
