@@ -926,6 +926,171 @@
     "https://mvb78.github.io/3dcity-assets/models/koeln/guerzenich.glb"
    ],
    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-aposteln-koeln",
+   "name": "St. Aposteln, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Drei Konchen, Westturm von etwa 67 m und zwei runde Treppentürme. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-aposteln-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-aposteln-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-aposteln-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-aposteln-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-gereon-koeln",
+   "name": "St. Gereon, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Das zehneckige Dekagon mit Kuppel, Langchor und zwei Osttürme. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-gereon-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-gereon-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-gereon-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-gereon-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-maria-im-kapitol-koeln",
+   "name": "St. Maria im Kapitol, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Kleeblattchor mit drei Konchen und niedriger Westturm. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-maria-im-kapitol-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-maria-im-kapitol-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-maria-im-kapitol-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-maria-im-kapitol-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-pantaleon-koeln",
+   "name": "St. Pantaleon, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Westwerk mit Mittelturm und zwei Flankentürmen. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-pantaleon-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-pantaleon-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-pantaleon-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-pantaleon-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-severin-koeln",
+   "name": "St. Severin, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Westturm von 79 m, langes Schiff und zwei kleine Osttürme. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-severin-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-severin-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-severin-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-severin-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-ursula-koeln",
+   "name": "St. Ursula, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Westturm mit geschweifter Haube, Schiff und Querhaus. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-ursula-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-ursula-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-ursula-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-ursula-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-kunibert-koeln",
+   "name": "St. Kunibert, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Großer Westturm, Querhaus und zwei Osttürme. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-kunibert-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-kunibert-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-kunibert-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-kunibert-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-andreas-koeln",
+   "name": "St. Andreas, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Achteckiger Vierungsturm und hoher Chor. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-andreas-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-andreas-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-andreas-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-andreas-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-georg-koeln",
+   "name": "St. Georg, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Gedrungener Westbau mit Walmdach und niedriges Schiff. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-georg-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-georg-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-georg-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-georg-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-maria-lyskirchen-koeln",
+   "name": "St. Maria in Lyskirchen, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Kleine Kirche am Rhein mit einem Turm. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-maria-lyskirchen-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-maria-lyskirchen-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-maria-lyskirchen-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-maria-lyskirchen-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "st-caecilien-koeln",
+   "name": "St. Cäcilien, Köln",
+   "category": "Gebäude",
+   "description": "Romanische Kirche. Schlichte Basilika ohne Turm, heute Museum Schnütgen. Stark vereinfacht, Maße geschätzt.",
+   "page": "https://mvb78.github.io/3dcity-assets/#st-caecilien-koeln",
+   "image": "https://mvb78.github.io/3dcity-assets/img/st-caecilien-koeln.jpg",
+   "glb": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-caecilien-koeln.glb"
+   ],
+   "glb_fine": [
+    "https://mvb78.github.io/3dcity-assets/models/koeln/st-caecilien-koeln.glb"
+   ],
+   "license": "https://creativecommons.org/licenses/by/4.0/"
   }
  ]
 }
