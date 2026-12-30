@@ -5,7 +5,7 @@
 
 **[Galerie mit 3D-Ansicht und Download](https://mvb78.github.io/3dcity-assets/)**
 
-Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst in Blender gebaut, ohne Fotos, Scans, Texturen oder fremde Modelle.
+Freie, leichte 3D-Modelle im Format glTF (`.glb`), selbst gebaut (Blender, die Kölner Wahrzeichen als Code), ohne Fotos, Scans, Texturen oder fremde Modelle.
 Du darfst sie in eigenen Projekten verwenden, auch kommerziell. Bitte nenne Michael van Bonn und [3dcity.live](https://3dcity.live) als Quelle ([Lizenz](#lizenz)).
 
 *Free, lightweight, self-built 3D models (glTF) of buses, cars, trains, trams, playground equipment, fountains, pedal boats and Cologne Cathedral. Models CC BY 4.0 (pedal boats CC0), scripts MIT. Used in the 3D city worlds of [3dcity.live](https://3dcity.live).*
@@ -16,7 +16,7 @@ Für Programme und KI-Assistenten: [`llms.txt`](llms.txt) und [`models.json`](mo
 
 Lade die gewünschte `.glb` aus [`models/`](models/) herunter und importiere sie, zum Beispiel in Blender, three.js, Godot oder Unity.
 
-- Jedes Modell gibt es schlank (`name.glb`) und fein (`name-max.glb`). Die Bilder zeigen die feine Fassung.
+- Die meisten Modelle gibt es schlank (`name.glb`) und fein (`name-max.glb`), die Bilder zeigen die feine Fassung. Die Kölner Wahrzeichen haben eine Datei.
 - Maße in Metern, Y zeigt nach oben. Fahrzeuge und Züge blicken nach +X, Brunnen nach +Z.
 - Keine Texturen und keine UVs. Farben ändert man über die Materialnamen (zum Beispiel `paint`).
 - Die Teile heißen `rolle-material`, zum Beispiel `glass-glass` oder `lit-lamp`.
@@ -471,6 +471,74 @@ Dateien: [`models/buildings/`](models/buildings/). Aus Programmcode erzeugt, ohn
 Westtürme mit durchbrochenen Helmen, Lang- und Querhaus mit Strebebögen, Chor mit Kapellenkranz, Vierungsturm und Sakristei. Freie Nachbildung, keine maßgetreue Kopie. Der Name „Kölner Dom“ bezeichnet nur das nachgebildete Bauwerk; es besteht keine Verbindung zur Hohen Domkirche oder zur Dombauhütte. Grundriss nach dem amtlichen LoD2-Gebäudemodell (Geobasis NRW, dl-de/zero-2-0), Turmhöhen 157,4 m und 109 m, x zeigt nach Osten.
 
 [`cologne-cathedral.glb`](models/buildings/cologne-cathedral.glb) (32.732 Dreiecke) · [`cologne-cathedral-max.glb`](models/buildings/cologne-cathedral-max.glb) (40.602)
+
+## Köln
+
+Dateien: [`models/koeln/`](models/koeln/). Eigene Modellierung als Code in der [3dcity-engine](https://github.com/mvb78/3dcity-engine/blob/main/web/src/monuments/koeln.ts), ohne Fotos, Scans oder fremde Modelle. Grundrisse nach dem LoD2-Gebäudemodell von Geobasis NRW ([dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0)). Maße: Meter, Y oben, -Z zeigt nach Norden. Je Modell eine Datei.
+
+### Groß St. Martin, Köln
+
+![Groß St. Martin, Köln](img/gross-st-martin-koeln.jpg)
+
+Romanische Kirche mit drei Konchen, Zwerggalerien und dem 75 m hohen Vierungsturm mit vier Ecktürmen. Turmhöhe veröffentlicht, übrige Maße geschätzt.
+
+[`gross-st-martin-koeln.glb`](models/koeln/gross-st-martin-koeln.glb) (30.189 Dreiecke)
+
+### Hahnentorburg, Köln
+
+![Hahnentorburg, Köln](img/hahnentorburg.jpg)
+
+Mittelalterliches Stadttor mit zwei halbrunden Türmen, Durchfahrt und Zinnen.
+
+[`hahnentorburg.glb`](models/koeln/hahnentorburg.glb) (3.078 Dreiecke)
+
+### Severinstorburg, Köln
+
+![Severinstorburg, Köln](img/severinstorburg.jpg)
+
+Eckiger Torturm mit Zeltdach, Anbauten und Zinnen.
+
+[`severinstorburg.glb`](models/koeln/severinstorburg.glb) (3.650 Dreiecke)
+
+### Eigelsteintorburg, Köln
+
+![Eigelsteintorburg, Köln](img/eigelsteintorburg.jpg)
+
+Torhaus zwischen zwei Flankentürmen mit Basaltsockel und Zinnen.
+
+[`eigelsteintorburg.glb`](models/koeln/eigelsteintorburg.glb) (3.922 Dreiecke)
+
+### Rathausturm und Rathauslaube, Köln
+
+![Rathausturm und Rathauslaube, Köln](img/rathausturm-koeln.jpg)
+
+Der 61 m hohe Ratsturm mit barocker Haube und die zweigeschossige Renaissance-Laube. Turmhöhe veröffentlicht, übrige Maße geschätzt.
+
+[`rathausturm-koeln.glb`](models/koeln/rathausturm-koeln.glb) (14.799 Dreiecke)
+
+### Gürzenich, Köln
+
+![Gürzenich, Köln](img/guerzenich.jpg)
+
+Gotisches Festhaus mit hohen Spitzbogenfenstern, Zinnen, Ecktürmchen und Walmdach, vereinfacht.
+
+[`guerzenich.glb`](models/koeln/guerzenich.glb) (10.217 Dreiecke)
+
+### Heinzelmännchenbrunnen, Köln
+
+![Heinzelmännchenbrunnen, Köln](img/heinzelmaennchenbrunnen.jpg)
+
+Reliefwand mit kleinen Figuren, darüber die Schneidersfrau mit Laterne. Stark vereinfachte Nachbildung des Brunnens von 1899.
+
+[`heinzelmaennchenbrunnen.glb`](models/koeln/heinzelmaennchenbrunnen.glb) (1.613 Dreiecke)
+
+### Jan-von-Werth-Brunnen, Köln
+
+![Jan-von-Werth-Brunnen, Köln](img/jan-von-werth-brunnen.jpg)
+
+Achteckiges Becken, Pfeiler mit dem Reitergeneral obenauf und zwei Figuren am Fuß. Stark vereinfachte Nachbildung des Brunnens von 1884.
+
+[`jan-von-werth-brunnen.glb`](models/koeln/jan-von-werth-brunnen.glb) (580 Dreiecke)
 
 ## Selbst erzeugen
 

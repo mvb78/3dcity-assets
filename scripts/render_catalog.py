@@ -21,6 +21,8 @@ PAINT = {"compact": (0.02, 0.16, 0.30), "coupe": (0.45, 0.015, 0.02), "estate": 
 
 
 def path(name):
+    if os.path.exists(os.path.join(MODELS, "koeln", f"{name}.glb")):
+        return os.path.join(MODELS, "koeln", f"{name}.glb")
     for d in ("buses", "vehicles", "trains", "fountains", "boats", "buildings", "playground"):
         p = os.path.join(MODELS, d, f"{name}-max.glb")
         if os.path.exists(p):
@@ -87,6 +89,10 @@ def shot(name):
     d = Vector((0.52, -1, 0.42)) if fountain else Vector((1, -0.85, 0.33)) if size.x < 8 else Vector((1, -0.95, 0.26))
     if name == "tritonenbrunnen":
         d = Vector((0.40, -1, 0.34))
+    # landmarks: seen from their better side (model x = east, Blender y = north)
+    d = Vector({"gross-st-martin-koeln": (1, -0.75, 0.32), "hahnentorburg": (-1, 0.35, 0.35), "severinstorburg": (0.3, -1, 0.35),
+                "eigelsteintorburg": (0.25, 1, 0.35), "rathausturm-koeln": (-1, 0.35, 0.3), "guerzenich": (1, -0.7, 0.45),
+                "heinzelmaennchenbrunnen": (0.3, -1, 0.3), "jan-von-werth-brunnen": (0.4, -1, 0.3)}.get(name, d))
     d.normalize()
     cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam"))
     s.collection.objects.link(cam)
